@@ -1,0 +1,881 @@
+Transaction_ID,Date,Customer_ID,Gender,Age,Product_Category,Quantity,Price_Per_Unit,Total_Amount,Store_Location,Year,Month,Month_Name,Day,Day_of_Week,Day_Name,Age_Group
+TXN_10000,2024-01-05,CUST_1102,Male,68,Electronics,5,301.16,1505.8,Downtown,2024,1,Jan,5,4,Friday,65 and Over
+TXN_10001,2024-04-28,CUST_1435,Female,36,Electronics,4,302.08,1208.32,Downtown,2024,4,Apr,28,6,Sunday,35-44
+TXN_10002,2025-01-08,CUST_1860,Female,79,Home & Kitchen,1,101.03,101.03,Downtown,2025,1,Jan,8,2,Wednesday,65 and Over
+TXN_10003,2024-03-05,CUST_1270,Male,78,Clothing,3,46.66,139.98,Suburb,2024,3,Mar,5,1,Tuesday,65 and Over
+TXN_10004,2024-05-25,CUST_1106,Male,18,Beauty,2,24.94,49.88,Suburb,2024,5,May,25,5,Saturday,Under 25
+TXN_10005,2024-08-11,CUST_1071,Female,79,Clothing,3,42.32,126.96,Suburb,2024,8,Aug,11,6,Sunday,65 and Over
+TXN_10006,2024-08-26,CUST_1700,Male,29,Clothing,5,47.05,235.25,Downtown,2024,8,Aug,26,0,Monday,25-34
+TXN_10007,2024-06-25,CUST_1020,Female,36,Electronics,4,312.42,1249.68,Mall Area,2024,6,Jun,25,1,Tuesday,35-44
+TXN_10008,2024-10-08,CUST_1614,Male,61,Electronics,3,283.04,849.12,Downtown,2024,10,Oct,8,1,Tuesday,55-64
+TXN_10009,2024-03-03,CUST_1121,Female,60,Home & Kitchen,1,99.82,99.82,Downtown,2024,3,Mar,3,6,Sunday,55-64
+TXN_10010,2024-08-04,CUST_1466,Female,28,Home & Kitchen,3,95.81,287.43,Uptown,2024,8,Aug,4,6,Sunday,25-34
+TXN_10011,2025-04-05,CUST_1214,Female,64,Beauty,4,28.57,114.28,Uptown,2025,4,Apr,5,5,Saturday,55-64
+TXN_10012,2024-04-14,CUST_1330,Male,34,Clothing,5,44.05,220.25,Suburb,2024,4,Apr,14,6,Sunday,25-34
+TXN_10013,2024-04-08,CUST_1458,Female,64,Beauty,5,25.99,129.95,Downtown,2024,4,Apr,8,0,Monday,55-64
+TXN_10014,2025-05-25,CUST_1087,Female,47,Beauty,1,28.01,28.01,Suburb,2025,5,May,25,6,Sunday,45-54
+TXN_10015,2025-01-19,CUST_1372,Male,73,Clothing,1,52.31,52.31,Downtown,2025,1,Jan,19,6,Sunday,65 and Over
+TXN_10017,2025-06-01,CUST_1871,Male,26,Beauty,1,26.18,26.18,Suburb,2025,6,Jun,1,6,Sunday,25-34
+TXN_10018,2025-04-20,CUST_1663,Female,54,Beauty,2,28.2,56.4,Downtown,2025,4,Apr,20,6,Sunday,45-54
+TXN_10019,2025-03-12,CUST_1130,Female,34,Home & Kitchen,3,100.56,301.68,Downtown,2025,3,Mar,12,2,Wednesday,25-34
+TXN_10020,2024-01-23,CUST_1661,Male,52,Electronics,3,348.49,1045.47,Suburb,2024,1,Jan,23,1,Tuesday,45-54
+TXN_10021,2025-04-02,CUST_1308,Female,17,Beauty,3,28.91,86.73,Mall Area,2025,4,Apr,2,2,Wednesday,Under 25
+TXN_10022,2024-03-23,CUST_1769,Male,42,Clothing,4,41.9,167.6,Mall Area,2024,3,Mar,23,5,Saturday,35-44
+TXN_10024,2024-03-25,CUST_1491,Other,27,Electronics,5,319.38,1596.9,Downtown,2024,3,Mar,25,0,Monday,25-34
+TXN_10025,2024-03-18,CUST_1413,Female,51,Clothing,5,46.42,232.1,Downtown,2024,3,Mar,18,0,Monday,45-54
+TXN_10026,2025-04-01,CUST_1805,Female,63,Clothing,5,53.57,267.85,Downtown,2025,4,Apr,1,1,Tuesday,55-64
+TXN_10027,2024-01-01,CUST_1385,Male,50,Clothing,1,52.09,52.09,Suburb,2024,1,Jan,1,0,Monday,45-54
+TXN_10028,2024-02-20,CUST_1191,Female,68,Beauty,5,26.77,133.85,Suburb,2024,2,Feb,20,1,Tuesday,65 and Over
+TXN_10029,2025-03-21,CUST_1955,Female,40,Beauty,3,26.71,80.13,Suburb,2025,3,Mar,21,4,Friday,35-44
+TXN_10030,2025-03-24,CUST_1276,Male,54,Clothing,2,50.82,101.64,Suburb,2025,3,Mar,24,0,Monday,45-54
+TXN_10031,2025-05-02,CUST_1160,Female,57,Home & Kitchen,5,99.13,495.65,Downtown,2025,5,May,2,4,Friday,55-64
+TXN_10032,2024-02-03,CUST_1459,Female,36,Clothing,2,42.43,84.86,Suburb,2024,2,Feb,3,5,Saturday,35-44
+TXN_10033,2024-12-13,CUST_1313,Female,34,Electronics,3,284.81,854.43,Downtown,2024,12,Dec,13,4,Friday,25-34
+TXN_10035,2024-03-12,CUST_1252,Female,43,Electronics,5,272.02,1360.1,Suburb,2024,3,Mar,12,1,Tuesday,35-44
+TXN_10036,2024-06-02,CUST_1747,Female,54,Clothing,1,49.89,49.89,Suburb,2024,6,Jun,2,6,Sunday,45-54
+TXN_10037,2024-09-06,CUST_1856,Male,44,Electronics,4,275.04,1100.16,Suburb,2024,9,Sep,6,4,Friday,35-44
+TXN_10038,2025-03-13,CUST_1560,Female,69,Electronics,2,318.18,636.36,Suburb,2025,3,Mar,13,3,Thursday,65 and Over
+TXN_10039,2024-04-27,CUST_1474,Female,30,Home & Kitchen,4,84.72,338.88,Downtown,2024,4,Apr,27,5,Saturday,25-34
+TXN_10040,2024-11-01,CUST_1058,Male,60,Clothing,1,51.75,51.75,Downtown,2024,11,Nov,1,4,Friday,55-64
+TXN_10041,2024-09-24,CUST_1510,Male,76,Clothing,5,48.98,244.9,Suburb,2024,9,Sep,24,1,Tuesday,65 and Over
+TXN_10042,2024-02-23,CUST_1681,Female,21,Electronics,2,292.86,585.72,Downtown,2024,2,Feb,23,4,Friday,Under 25
+TXN_10043,2024-08-23,CUST_1475,Female,59,Beauty,4,29.87,119.48,Suburb,2024,8,Aug,23,4,Friday,55-64
+TXN_10044,2025-01-23,CUST_1699,Female,73,Clothing,4,51.11,204.44,Uptown,2025,1,Jan,23,3,Thursday,65 and Over
+TXN_10045,2025-02-04,CUST_1975,Female,70,Beauty,3,28.63,85.89,Mall Area,2025,2,Feb,4,1,Tuesday,65 and Over
+TXN_10046,2024-10-29,CUST_1782,Other,62,Clothing,1,44.91,44.91,Mall Area,2024,10,Oct,29,1,Tuesday,55-64
+TXN_10047,2024-07-25,CUST_1189,Male,41,Electronics,2,277.17,554.34,Downtown,2024,7,Jul,25,3,Thursday,35-44
+TXN_10048,2024-08-16,CUST_1957,Male,67,Clothing,2,46.55,93.1,Mall Area,2024,8,Aug,16,4,Friday,65 and Over
+TXN_10049,2024-03-15,CUST_1686,Female,49,Electronics,5,350.61,1753.05,Suburb,2024,3,Mar,15,4,Friday,45-54
+TXN_10050,2025-03-10,CUST_1957,Male,65,Clothing,3,42.16,126.48,Suburb,2025,3,Mar,10,0,Monday,55-64
+TXN_10051,2024-04-12,CUST_1562,Male,51,Clothing,2,40.9,81.8,Downtown,2024,4,Apr,12,4,Friday,45-54
+TXN_10052,2025-02-25,CUST_1875,Male,71,Home & Kitchen,3,93.33,279.99,Uptown,2025,2,Feb,25,1,Tuesday,65 and Over
+TXN_10053,2024-11-01,CUST_1566,Male,22,Electronics,2,338.72,677.44,Downtown,2024,11,Nov,1,4,Friday,Under 25
+TXN_10054,2024-04-07,CUST_1243,Male,34,Beauty,3,27.44,82.32,Uptown,2024,4,Apr,7,6,Sunday,25-34
+TXN_10055,2024-11-30,CUST_1831,Other,67,Electronics,2,279.41,558.82,Downtown,2024,11,Nov,30,5,Saturday,65 and Over
+TXN_10056,2025-03-10,CUST_1504,Male,26,Clothing,1,47.62,47.62,Suburb,2025,3,Mar,10,0,Monday,25-34
+TXN_10057,2025-03-22,CUST_1130,Female,63,Clothing,5,52.06,260.3,Suburb,2025,3,Mar,22,5,Saturday,55-64
+TXN_10059,2024-09-05,CUST_1818,Female,78,Electronics,4,300.69,1202.76,Downtown,2024,9,Sep,5,3,Thursday,65 and Over
+TXN_10060,2024-06-14,CUST_1646,Male,56,Electronics,3,319.27,957.81,Suburb,2024,6,Jun,14,4,Friday,55-64
+TXN_10061,2025-04-25,CUST_1020,Female,43,Clothing,5,49.18,245.9,Downtown,2025,4,Apr,25,4,Friday,35-44
+TXN_10063,2024-04-15,CUST_1166,Female,25,Electronics,2,301.41,602.82,Suburb,2024,4,Apr,15,0,Monday,Under 25
+TXN_10064,2024-03-21,CUST_1273,Female,64,Clothing,3,51.32,153.96,Uptown,2024,3,Mar,21,3,Thursday,55-64
+TXN_10065,2024-05-12,CUST_1387,Female,72,Electronics,4,296.36,1185.44,Suburb,2024,5,May,12,6,Sunday,65 and Over
+TXN_10066,2024-05-17,CUST_1600,Male,48,Electronics,2,330.3,660.6,Downtown,2024,5,May,17,4,Friday,45-54
+TXN_10067,2024-07-02,CUST_1315,Female,34,Beauty,3,24.43,73.29,Downtown,2024,7,Jul,2,1,Tuesday,25-34
+TXN_10068,2025-02-04,CUST_1013,Female,64,Clothing,5,46.98,234.9,Downtown,2025,2,Feb,4,1,Tuesday,55-64
+TXN_10069,2024-11-25,CUST_1241,Female,24,Electronics,2,283.63,567.26,Mall Area,2024,11,Nov,25,0,Monday,Under 25
+TXN_10070,2025-05-22,CUST_1776,Other,46,Clothing,4,50.9,203.6,Uptown,2025,5,May,22,3,Thursday,45-54
+TXN_10071,2024-03-09,CUST_1345,Male,66,Beauty,5,22.54,112.7,Downtown,2024,3,Mar,9,5,Saturday,65 and Over
+TXN_10072,2024-02-22,CUST_1564,Other,29,Clothing,1,53.63,53.63,Downtown,2024,2,Feb,22,3,Thursday,25-34
+TXN_10073,2025-03-25,CUST_1897,Male,17,Clothing,3,42.12,126.36,Uptown,2025,3,Mar,25,1,Tuesday,Under 25
+TXN_10074,2024-07-23,CUST_1339,Male,51,Electronics,5,348.09,1740.45,Uptown,2024,7,Jul,23,1,Tuesday,45-54
+TXN_10075,2024-05-05,CUST_1091,Male,54,Clothing,2,48.7,97.4,Uptown,2024,5,May,5,6,Sunday,45-54
+TXN_10077,2024-04-20,CUST_1955,Female,70,Beauty,2,28.07,56.14,Suburb,2024,4,Apr,20,5,Saturday,65 and Over
+TXN_10078,2024-07-01,CUST_1454,Male,37,Home & Kitchen,3,82.53,247.59,Downtown,2024,7,Jul,1,0,Monday,35-44
+TXN_10079,2024-04-04,CUST_1427,Male,25,Beauty,4,26.82,107.28,Suburb,2024,4,Apr,4,3,Thursday,Under 25
+TXN_10080,2025-01-08,CUST_1508,Female,78,Clothing,1,43.04,43.04,Suburb,2025,1,Jan,8,2,Wednesday,65 and Over
+TXN_10081,2025-06-03,CUST_1775,Female,22,Clothing,4,41.59,166.36,Suburb,2025,6,Jun,3,1,Tuesday,Under 25
+TXN_10082,2024-12-25,CUST_1942,Female,70,Clothing,3,51.08,153.24,Suburb,2024,12,Dec,25,2,Wednesday,65 and Over
+TXN_10083,2024-10-07,CUST_1034,Female,74,Electronics,2,287.55,575.1,Downtown,2024,10,Oct,7,0,Monday,65 and Over
+TXN_10085,2024-07-13,CUST_1080,Male,53,Beauty,2,28.72,57.44,Suburb,2024,7,Jul,13,5,Saturday,45-54
+TXN_10087,2024-03-01,CUST_1561,Female,63,Clothing,4,42.16,168.64,Suburb,2024,3,Mar,1,4,Friday,55-64
+TXN_10088,2024-02-20,CUST_1871,Male,50,Clothing,2,49.62,99.24,Uptown,2024,2,Feb,20,1,Tuesday,45-54
+TXN_10089,2025-02-06,CUST_1387,Female,27,Clothing,4,48.02,192.08,Uptown,2025,2,Feb,6,3,Thursday,25-34
+TXN_10090,2024-01-05,CUST_1001,Male,50,Electronics,1,271.22,271.22,Suburb,2024,1,Jan,5,4,Friday,45-54
+TXN_10091,2025-04-10,CUST_1389,Male,40,Home & Kitchen,1,101.62,101.62,Suburb,2025,4,Apr,10,3,Thursday,35-44
+TXN_10093,2025-02-08,CUST_1105,Female,78,Beauty,5,27.88,139.4,Suburb,2025,2,Feb,8,5,Saturday,65 and Over
+TXN_10094,2025-05-27,CUST_1771,Female,52,Beauty,2,24.26,48.52,Suburb,2025,5,May,27,1,Tuesday,45-54
+TXN_10095,2024-08-20,CUST_1821,Female,36,Beauty,4,27.41,109.64,Suburb,2024,8,Aug,20,1,Tuesday,35-44
+TXN_10097,2024-12-11,CUST_1702,Male,45,Electronics,3,283.87,851.61,Suburb,2024,12,Dec,11,2,Wednesday,35-44
+TXN_10098,2024-02-15,CUST_1401,Female,25,Clothing,5,47.45,237.25,Downtown,2024,2,Feb,15,3,Thursday,Under 25
+TXN_10099,2024-03-18,CUST_1729,Female,60,Beauty,5,27.71,138.55,Downtown,2024,3,Mar,18,0,Monday,55-64
+TXN_10100,2024-03-13,CUST_1555,Male,76,Clothing,3,44.52,133.56,Suburb,2024,3,Mar,13,2,Wednesday,65 and Over
+TXN_10101,2024-09-05,CUST_1161,Female,78,Home & Kitchen,3,84.11,252.33,Suburb,2024,9,Sep,5,3,Thursday,65 and Over
+TXN_10102,2024-02-16,CUST_1201,Male,24,Clothing,2,42.71,85.42,Uptown,2024,2,Feb,16,4,Friday,Under 25
+TXN_10103,2024-04-30,CUST_1957,Female,54,Clothing,1,43.89,43.89,Suburb,2024,4,Apr,30,1,Tuesday,45-54
+TXN_10104,2024-08-01,CUST_1995,Male,38,Clothing,1,49.73,49.73,Suburb,2024,8,Aug,1,3,Thursday,35-44
+TXN_10105,2024-08-26,CUST_1269,Female,58,Clothing,5,51.0,255.0,Suburb,2024,8,Aug,26,0,Monday,55-64
+TXN_10106,2024-02-25,CUST_1862,Female,74,Clothing,5,48.33,241.65,Suburb,2024,2,Feb,25,6,Sunday,65 and Over
+TXN_10107,2024-12-15,CUST_1815,Male,76,Beauty,4,24.62,98.48,Suburb,2024,12,Dec,15,6,Sunday,65 and Over
+TXN_10108,2024-04-16,CUST_1270,Female,31,Beauty,2,22.68,45.36,Suburb,2024,4,Apr,16,1,Tuesday,25-34
+TXN_10109,2024-02-17,CUST_1455,Male,79,Home & Kitchen,1,94.91,94.91,Suburb,2024,2,Feb,17,5,Saturday,65 and Over
+TXN_10110,2024-12-02,CUST_1461,Male,71,Home & Kitchen,2,81.17,162.34,Downtown,2024,12,Dec,2,0,Monday,65 and Over
+TXN_10111,2024-01-26,CUST_1726,Male,69,Home & Kitchen,4,90.78,363.12,Uptown,2024,1,Jan,26,4,Friday,65 and Over
+TXN_10112,2024-09-13,CUST_1251,Male,67,Electronics,5,343.14,1715.7,Downtown,2024,9,Sep,13,4,Friday,65 and Over
+TXN_10114,2024-09-09,CUST_1295,Female,23,Electronics,5,297.13,1485.65,Downtown,2024,9,Sep,9,0,Monday,Under 25
+TXN_10115,2024-10-29,CUST_1724,Female,36,Electronics,3,283.55,850.65,Downtown,2024,10,Oct,29,1,Tuesday,35-44
+TXN_10117,2025-06-09,CUST_1748,Male,62,Clothing,5,47.43,237.15,Downtown,2025,6,Jun,9,0,Monday,55-64
+TXN_10118,2025-04-18,CUST_1337,Male,32,Electronics,1,299.95,299.95,Downtown,2025,4,Apr,18,4,Friday,25-34
+TXN_10119,2024-01-28,CUST_1878,Male,54,Electronics,3,278.06,834.18,Suburb,2024,1,Jan,28,6,Sunday,45-54
+TXN_10120,2024-03-18,CUST_1052,Male,31,Electronics,2,302.02,604.04,Suburb,2024,3,Mar,18,0,Monday,25-34
+TXN_10121,2024-08-03,CUST_1791,Female,29,Home & Kitchen,1,84.27,84.27,Downtown,2024,8,Aug,3,5,Saturday,25-34
+TXN_10122,2025-01-20,CUST_1921,Male,29,Electronics,4,347.76,1391.04,Suburb,2025,1,Jan,20,0,Monday,25-34
+TXN_10123,2024-12-30,CUST_1216,Female,77,Electronics,5,287.37,1436.85,Uptown,2024,12,Dec,30,0,Monday,65 and Over
+TXN_10125,2024-11-07,CUST_1187,Male,27,Clothing,3,43.04,129.12,Suburb,2024,11,Nov,7,3,Thursday,25-34
+TXN_10126,2024-01-07,CUST_1379,Female,46,Home & Kitchen,2,80.29,160.58,Downtown,2024,1,Jan,7,6,Sunday,45-54
+TXN_10127,2024-01-03,CUST_1492,Female,23,Electronics,5,317.44,1587.2,Uptown,2024,1,Jan,3,2,Wednesday,Under 25
+TXN_10128,2024-12-28,CUST_1040,Female,54,Clothing,2,41.24,82.48,Suburb,2024,12,Dec,28,5,Saturday,45-54
+TXN_10129,2025-05-22,CUST_1156,Female,34,Beauty,1,27.77,27.77,Downtown,2025,5,May,22,3,Thursday,25-34
+TXN_10130,2024-09-30,CUST_1014,Male,77,Home & Kitchen,3,81.18,243.54,Uptown,2024,9,Sep,30,0,Monday,65 and Over
+TXN_10131,2025-05-20,CUST_1812,Male,58,Beauty,2,28.63,57.26,Suburb,2025,5,May,20,1,Tuesday,55-64
+TXN_10133,2024-07-10,CUST_1856,Male,74,Electronics,2,270.49,540.98,Uptown,2024,7,Jul,10,2,Wednesday,65 and Over
+TXN_10134,2025-04-29,CUST_1838,Female,62,Clothing,4,52.81,211.24,Suburb,2025,4,Apr,29,1,Tuesday,55-64
+TXN_10135,2024-01-28,CUST_1520,Male,32,Clothing,4,46.58,186.32,Uptown,2024,1,Jan,28,6,Sunday,25-34
+TXN_10136,2024-02-08,CUST_1343,Female,30,Home & Kitchen,4,100.87,403.48,Suburb,2024,2,Feb,8,3,Thursday,25-34
+TXN_10137,2024-09-29,CUST_1128,Female,69,Electronics,1,345.81,345.81,Suburb,2024,9,Sep,29,6,Sunday,65 and Over
+TXN_10138,2024-08-18,CUST_1647,Male,53,Electronics,5,285.14,1425.7,Uptown,2024,8,Aug,18,6,Sunday,45-54
+TXN_10139,2024-03-26,CUST_1471,Male,73,Clothing,3,43.13,129.39,Suburb,2024,3,Mar,26,1,Tuesday,65 and Over
+TXN_10140,2025-04-18,CUST_1062,Female,76,Electronics,3,311.28,933.84,Uptown,2025,4,Apr,18,4,Friday,65 and Over
+TXN_10141,2024-05-05,CUST_1138,Female,27,Electronics,3,314.75,944.25,Uptown,2024,5,May,5,6,Sunday,25-34
+TXN_10142,2025-06-20,CUST_1498,Female,20,Home & Kitchen,4,83.91,335.64,Mall Area,2025,6,Jun,20,4,Friday,Under 25
+TXN_10144,2025-06-08,CUST_1391,Male,28,Beauty,2,29.97,59.94,Suburb,2025,6,Jun,8,6,Sunday,25-34
+TXN_10145,2024-07-30,CUST_1674,Male,68,Beauty,4,27.08,108.32,Downtown,2024,7,Jul,30,1,Tuesday,65 and Over
+TXN_10146,2024-01-25,CUST_1418,Male,18,Clothing,3,52.67,158.01,Uptown,2024,1,Jan,25,3,Thursday,Under 25
+TXN_10147,2025-01-28,CUST_1288,Female,53,Electronics,1,348.16,348.16,Downtown,2025,1,Jan,28,1,Tuesday,45-54
+TXN_10148,2024-03-07,CUST_1378,Female,39,Electronics,1,344.97,344.97,Downtown,2024,3,Mar,7,3,Thursday,35-44
+TXN_10150,2024-04-18,CUST_1489,Female,73,Beauty,5,24.81,124.05,Uptown,2024,4,Apr,18,3,Thursday,65 and Over
+TXN_10151,2024-05-25,CUST_1230,Female,77,Clothing,2,48.36,96.72,Uptown,2024,5,May,25,5,Saturday,65 and Over
+TXN_10152,2024-04-20,CUST_1040,Male,52,Electronics,3,346.85,1040.55,Suburb,2024,4,Apr,20,5,Saturday,45-54
+TXN_10154,2024-04-20,CUST_1134,Female,42,Home & Kitchen,3,78.92,236.76,Suburb,2024,4,Apr,20,5,Saturday,35-44
+TXN_10155,2025-04-14,CUST_1200,Male,17,Home & Kitchen,4,95.0,380.0,Suburb,2025,4,Apr,14,0,Monday,Under 25
+TXN_10156,2024-02-03,CUST_1839,Female,36,Home & Kitchen,2,94.77,189.54,Suburb,2024,2,Feb,3,5,Saturday,35-44
+TXN_10158,2025-02-28,CUST_1929,Male,76,Clothing,4,53.43,213.72,Downtown,2025,2,Feb,28,4,Friday,65 and Over
+TXN_10159,2025-06-01,CUST_1032,Female,71,Beauty,5,29.5,147.5,Suburb,2025,6,Jun,1,6,Sunday,65 and Over
+TXN_10160,2024-10-08,CUST_1047,Female,20,Electronics,4,332.4,1329.6,Suburb,2024,10,Oct,8,1,Tuesday,Under 25
+TXN_10161,2024-11-15,CUST_1502,Female,46,Beauty,4,24.54,98.16,Suburb,2024,11,Nov,15,4,Friday,45-54
+TXN_10162,2025-03-18,CUST_1406,Female,24,Beauty,4,27.03,108.12,Mall Area,2025,3,Mar,18,1,Tuesday,Under 25
+TXN_10163,2024-11-10,CUST_1573,Female,17,Electronics,1,348.04,348.04,Downtown,2024,11,Nov,10,6,Sunday,Under 25
+TXN_10164,2025-01-11,CUST_1727,Male,73,Beauty,3,25.54,76.62,Downtown,2025,1,Jan,11,5,Saturday,65 and Over
+TXN_10165,2024-10-15,CUST_1804,Male,63,Home & Kitchen,3,101.27,303.81,Suburb,2024,10,Oct,15,1,Tuesday,55-64
+TXN_10166,2025-03-12,CUST_1098,Female,73,Clothing,3,51.2,153.6,Downtown,2025,3,Mar,12,2,Wednesday,65 and Over
+TXN_10167,2024-10-03,CUST_1683,Female,45,Home & Kitchen,5,93.88,469.4,Downtown,2024,10,Oct,3,3,Thursday,35-44
+TXN_10168,2025-05-17,CUST_1871,Male,76,Electronics,4,349.54,1398.16,Downtown,2025,5,May,17,5,Saturday,65 and Over
+TXN_10169,2025-05-30,CUST_1725,Male,66,Clothing,4,43.01,172.04,Suburb,2025,5,May,30,4,Friday,65 and Over
+TXN_10170,2024-12-15,CUST_1986,Female,55,Clothing,2,47.17,94.34,Downtown,2024,12,Dec,15,6,Sunday,45-54
+TXN_10171,2025-03-21,CUST_1546,Female,45,Clothing,2,50.89,101.78,Uptown,2025,3,Mar,21,4,Friday,35-44
+TXN_10173,2024-05-16,CUST_1738,Female,18,Home & Kitchen,4,95.58,382.32,Downtown,2024,5,May,16,3,Thursday,Under 25
+TXN_10174,2024-08-30,CUST_1612,Male,27,Beauty,5,24.93,124.65,Uptown,2024,8,Aug,30,4,Friday,25-34
+TXN_10175,2024-02-09,CUST_1942,Male,59,Clothing,3,49.38,148.14,Downtown,2024,2,Feb,9,4,Friday,55-64
+TXN_10176,2024-08-16,CUST_1461,Female,56,Home & Kitchen,4,100.24,400.96,Uptown,2024,8,Aug,16,4,Friday,55-64
+TXN_10177,2024-08-10,CUST_1642,Male,63,Electronics,1,335.11,335.11,Mall Area,2024,8,Aug,10,5,Saturday,55-64
+TXN_10178,2024-01-06,CUST_1768,Male,34,Home & Kitchen,1,98.07,98.07,Downtown,2024,1,Jan,6,5,Saturday,25-34
+TXN_10180,2025-04-12,CUST_1217,Female,50,Electronics,3,345.23,1035.69,Uptown,2025,4,Apr,12,5,Saturday,45-54
+TXN_10181,2024-03-15,CUST_1502,Female,15,Beauty,1,25.92,25.92,Mall Area,2024,3,Mar,15,4,Friday,Under 25
+TXN_10182,2024-01-04,CUST_1766,Male,29,Electronics,2,273.3,546.6,Suburb,2024,1,Jan,4,3,Thursday,25-34
+TXN_10183,2024-04-27,CUST_1397,Female,31,Electronics,4,344.41,1377.64,Downtown,2024,4,Apr,27,5,Saturday,25-34
+TXN_10184,2025-05-18,CUST_1870,Female,38,Clothing,1,44.45,44.45,Uptown,2025,5,May,18,6,Sunday,35-44
+TXN_10185,2025-03-16,CUST_1794,Other,72,Electronics,5,339.46,1697.3,Downtown,2025,3,Mar,16,6,Sunday,65 and Over
+TXN_10186,2024-07-12,CUST_1392,Male,37,Electronics,4,337.36,1349.44,Downtown,2024,7,Jul,12,4,Friday,35-44
+TXN_10187,2025-01-26,CUST_1206,Female,60,Electronics,4,311.31,1245.24,Downtown,2025,1,Jan,26,6,Sunday,55-64
+TXN_10188,2024-01-26,CUST_1014,Male,22,Clothing,1,53.21,53.21,Downtown,2024,1,Jan,26,4,Friday,Under 25
+TXN_10189,2025-03-10,CUST_1857,Female,73,Electronics,2,279.47,558.94,Suburb,2025,3,Mar,10,0,Monday,65 and Over
+TXN_10190,2024-06-21,CUST_1553,Female,73,Beauty,5,26.25,131.25,Uptown,2024,6,Jun,21,4,Friday,65 and Over
+TXN_10192,2024-11-21,CUST_1460,Female,53,Home & Kitchen,4,93.73,374.92,Downtown,2024,11,Nov,21,3,Thursday,45-54
+TXN_10194,2024-04-27,CUST_1574,Male,75,Clothing,1,51.59,51.59,Mall Area,2024,4,Apr,27,5,Saturday,65 and Over
+TXN_10195,2024-08-12,CUST_1863,Female,30,Beauty,3,27.23,81.69,Downtown,2024,8,Aug,12,0,Monday,25-34
+TXN_10196,2025-06-15,CUST_1742,Male,16,Home & Kitchen,1,83.96,83.96,Downtown,2025,6,Jun,15,6,Sunday,Under 25
+TXN_10197,2024-04-22,CUST_1240,Female,31,Home & Kitchen,2,85.22,170.44,Uptown,2024,4,Apr,22,0,Monday,25-34
+TXN_10198,2024-05-19,CUST_1563,Male,44,Clothing,3,44.21,132.63,Suburb,2024,5,May,19,6,Sunday,35-44
+TXN_10199,2024-01-01,CUST_1095,Female,27,Electronics,2,278.47,556.94,Uptown,2024,1,Jan,1,0,Monday,25-34
+TXN_10200,2024-03-30,CUST_1899,Male,27,Beauty,1,27.17,27.17,Uptown,2024,3,Mar,30,5,Saturday,25-34
+TXN_10201,2024-11-15,CUST_1733,Female,57,Beauty,3,24.74,74.22,Suburb,2024,11,Nov,15,4,Friday,55-64
+TXN_10202,2024-05-18,CUST_1484,Female,35,Beauty,3,24.18,72.54,Downtown,2024,5,May,18,5,Saturday,25-34
+TXN_10203,2025-05-25,CUST_1406,Female,69,Clothing,2,47.09,94.18,Suburb,2025,5,May,25,6,Sunday,65 and Over
+TXN_10204,2024-09-15,CUST_1230,Female,54,Home & Kitchen,5,95.22,476.1,Downtown,2024,9,Sep,15,6,Sunday,45-54
+TXN_10205,2024-01-10,CUST_1748,Female,29,Home & Kitchen,2,94.86,189.72,Suburb,2024,1,Jan,10,2,Wednesday,25-34
+TXN_10206,2024-09-17,CUST_1654,Male,66,Electronics,2,333.51,667.02,Uptown,2024,9,Sep,17,1,Tuesday,65 and Over
+TXN_10207,2024-06-20,CUST_1170,Male,67,Electronics,3,304.46,913.38,Suburb,2024,6,Jun,20,3,Thursday,65 and Over
+TXN_10208,2024-01-13,CUST_1540,Female,66,Electronics,5,344.22,1721.1,Mall Area,2024,1,Jan,13,5,Saturday,65 and Over
+TXN_10209,2024-06-16,CUST_1035,Male,44,Home & Kitchen,1,87.83,87.83,Suburb,2024,6,Jun,16,6,Sunday,35-44
+TXN_10210,2024-11-16,CUST_1524,Female,47,Beauty,5,22.86,114.3,Uptown,2024,11,Nov,16,5,Saturday,45-54
+TXN_10211,2024-11-14,CUST_1159,Other,71,Beauty,2,29.98,59.96,Suburb,2024,11,Nov,14,3,Thursday,65 and Over
+TXN_10212,2024-11-24,CUST_1838,Male,66,Clothing,5,51.44,257.2,Mall Area,2024,11,Nov,24,6,Sunday,65 and Over
+TXN_10213,2025-02-22,CUST_1698,Female,23,Clothing,1,43.62,43.62,Uptown,2025,2,Feb,22,5,Saturday,Under 25
+TXN_10215,2024-11-13,CUST_1085,Female,15,Clothing,3,51.12,153.36,Mall Area,2024,11,Nov,13,2,Wednesday,Under 25
+TXN_10216,2024-08-23,CUST_1795,Male,58,Beauty,4,29.36,117.44,Suburb,2024,8,Aug,23,4,Friday,55-64
+TXN_10217,2024-11-29,CUST_1577,Male,23,Home & Kitchen,2,98.11,196.22,Downtown,2024,11,Nov,29,4,Friday,Under 25
+TXN_10218,2025-01-10,CUST_1681,Female,46,Home & Kitchen,1,98.96,98.96,Suburb,2025,1,Jan,10,4,Friday,45-54
+TXN_10220,2024-05-16,CUST_1573,Female,26,Clothing,1,52.49,52.49,Suburb,2024,5,May,16,3,Thursday,25-34
+TXN_10221,2025-05-27,CUST_1952,Female,71,Clothing,4,46.88,187.52,Downtown,2025,5,May,27,1,Tuesday,65 and Over
+TXN_10222,2024-10-22,CUST_1645,Male,22,Beauty,1,27.29,27.29,Uptown,2024,10,Oct,22,1,Tuesday,Under 25
+TXN_10223,2024-11-15,CUST_1795,Female,41,Home & Kitchen,3,100.12,300.36,Uptown,2024,11,Nov,15,4,Friday,35-44
+TXN_10224,2024-12-14,CUST_1027,Male,76,Electronics,4,287.05,1148.2,Suburb,2024,12,Dec,14,5,Saturday,65 and Over
+TXN_10225,2024-08-16,CUST_1619,Female,26,Clothing,4,41.75,167.0,Downtown,2024,8,Aug,16,4,Friday,25-34
+TXN_10226,2024-09-26,CUST_1555,Female,79,Electronics,2,301.26,602.52,Downtown,2024,9,Sep,26,3,Thursday,65 and Over
+TXN_10227,2024-10-17,CUST_1339,Female,56,Beauty,5,25.3,126.5,Uptown,2024,10,Oct,17,3,Thursday,55-64
+TXN_10228,2024-06-13,CUST_1797,Female,76,Clothing,4,45.98,183.92,Uptown,2024,6,Jun,13,3,Thursday,65 and Over
+TXN_10229,2024-01-05,CUST_1957,Male,25,Clothing,3,48.29,144.87,Downtown,2024,1,Jan,5,4,Friday,Under 25
+TXN_10230,2025-01-13,CUST_1330,Female,57,Electronics,2,317.46,634.92,Downtown,2025,1,Jan,13,0,Monday,55-64
+TXN_10231,2024-03-18,CUST_1639,Male,31,Clothing,3,51.81,155.43,Downtown,2024,3,Mar,18,0,Monday,25-34
+TXN_10232,2025-02-13,CUST_1505,Female,46,Home & Kitchen,2,100.01,200.02,Uptown,2025,2,Feb,13,3,Thursday,45-54
+TXN_10233,2024-05-11,CUST_1347,Male,54,Electronics,5,281.59,1407.95,Downtown,2024,5,May,11,5,Saturday,45-54
+TXN_10234,2024-02-11,CUST_1472,Female,37,Beauty,4,29.2,116.8,Downtown,2024,2,Feb,11,6,Sunday,35-44
+TXN_10235,2024-03-29,CUST_1230,Female,70,Beauty,2,22.85,45.7,Downtown,2024,3,Mar,29,4,Friday,65 and Over
+TXN_10236,2025-02-05,CUST_1189,Male,20,Home & Kitchen,4,81.93,327.72,Suburb,2025,2,Feb,5,2,Wednesday,Under 25
+TXN_10237,2024-10-22,CUST_1224,Male,64,Electronics,2,327.62,655.24,Suburb,2024,10,Oct,22,1,Tuesday,55-64
+TXN_10238,2024-10-21,CUST_1384,Female,51,Home & Kitchen,5,88.83,444.15,Downtown,2024,10,Oct,21,0,Monday,45-54
+TXN_10239,2025-06-09,CUST_1376,Male,78,Clothing,4,51.02,204.08,Mall Area,2025,6,Jun,9,0,Monday,65 and Over
+TXN_10241,2024-01-23,CUST_1957,Male,63,Home & Kitchen,3,97.2,291.6,Downtown,2024,1,Jan,23,1,Tuesday,55-64
+TXN_10242,2024-05-22,CUST_1632,Male,25,Electronics,3,287.09,861.27,Mall Area,2024,5,May,22,2,Wednesday,Under 25
+TXN_10243,2024-05-24,CUST_1627,Female,63,Electronics,4,334.92,1339.68,Suburb,2024,5,May,24,4,Friday,55-64
+TXN_10244,2024-08-12,CUST_1972,Female,35,Clothing,2,51.97,103.94,Suburb,2024,8,Aug,12,0,Monday,25-34
+TXN_10245,2025-05-17,CUST_1744,Male,77,Clothing,1,51.86,51.86,Downtown,2025,5,May,17,5,Saturday,65 and Over
+TXN_10246,2024-04-13,CUST_1258,Male,42,Electronics,1,298.49,298.49,Uptown,2024,4,Apr,13,5,Saturday,35-44
+TXN_10247,2024-02-08,CUST_1358,Male,31,Electronics,3,272.83,818.49,Suburb,2024,2,Feb,8,3,Thursday,25-34
+TXN_10250,2024-06-27,CUST_1410,Male,70,Electronics,3,299.0,897.0,Suburb,2024,6,Jun,27,3,Thursday,65 and Over
+TXN_10251,2025-03-23,CUST_1648,Male,42,Clothing,3,53.82,161.46,Uptown,2025,3,Mar,23,6,Sunday,35-44
+TXN_10252,2025-05-14,CUST_1317,Female,52,Electronics,2,354.08,708.16,Mall Area,2025,5,May,14,2,Wednesday,45-54
+TXN_10253,2024-01-15,CUST_1676,Male,51,Clothing,4,44.44,177.76,Downtown,2024,1,Jan,15,0,Monday,45-54
+TXN_10254,2024-10-15,CUST_1224,Female,63,Clothing,3,53.05,159.15,Uptown,2024,10,Oct,15,1,Tuesday,55-64
+TXN_10255,2025-04-22,CUST_1818,Female,57,Clothing,1,48.33,48.33,Downtown,2025,4,Apr,22,1,Tuesday,55-64
+TXN_10256,2024-08-18,CUST_1233,Female,50,Home & Kitchen,2,95.36,190.72,Suburb,2024,8,Aug,18,6,Sunday,45-54
+TXN_10257,2025-02-23,CUST_1683,Female,72,Clothing,5,44.18,220.9,Downtown,2025,2,Feb,23,6,Sunday,65 and Over
+TXN_10258,2024-06-05,CUST_1663,Female,27,Clothing,5,48.88,244.4,Suburb,2024,6,Jun,5,2,Wednesday,25-34
+TXN_10259,2025-03-16,CUST_1974,Female,66,Clothing,2,48.19,96.38,Downtown,2025,3,Mar,16,6,Sunday,65 and Over
+TXN_10260,2024-04-06,CUST_1826,Female,72,Home & Kitchen,5,80.11,400.55,Downtown,2024,4,Apr,6,5,Saturday,65 and Over
+TXN_10261,2025-02-14,CUST_1373,Female,46,Home & Kitchen,3,91.35,274.05,Downtown,2025,2,Feb,14,4,Friday,45-54
+TXN_10263,2024-09-10,CUST_1607,Female,72,Beauty,2,29.23,58.46,Mall Area,2024,9,Sep,10,1,Tuesday,65 and Over
+TXN_10265,2025-06-05,CUST_1232,Male,42,Clothing,5,40.95,204.75,Uptown,2025,6,Jun,5,3,Thursday,35-44
+TXN_10266,2025-05-31,CUST_1691,Male,15,Electronics,2,332.53,665.06,Downtown,2025,5,May,31,5,Saturday,Under 25
+TXN_10269,2024-08-15,CUST_1496,Female,54,Beauty,2,23.19,46.38,Mall Area,2024,8,Aug,15,3,Thursday,45-54
+TXN_10270,2024-08-03,CUST_1441,Female,77,Clothing,2,46.4,92.8,Suburb,2024,8,Aug,3,5,Saturday,65 and Over
+TXN_10271,2024-01-15,CUST_1563,Female,18,Home & Kitchen,4,91.34,365.36,Uptown,2024,1,Jan,15,0,Monday,Under 25
+TXN_10272,2024-06-05,CUST_1267,Male,52,Clothing,5,42.45,212.25,Mall Area,2024,6,Jun,5,2,Wednesday,45-54
+TXN_10273,2024-09-17,CUST_1509,Female,41,Electronics,2,282.79,565.58,Uptown,2024,9,Sep,17,1,Tuesday,35-44
+TXN_10274,2024-06-05,CUST_1806,Female,23,Clothing,3,41.24,123.72,Downtown,2024,6,Jun,5,2,Wednesday,Under 25
+TXN_10275,2024-02-16,CUST_1385,Other,30,Clothing,3,42.9,128.7,Downtown,2024,2,Feb,16,4,Friday,25-34
+TXN_10276,2024-11-19,CUST_1386,Male,70,Clothing,2,48.15,96.3,Suburb,2024,11,Nov,19,1,Tuesday,65 and Over
+TXN_10277,2024-05-09,CUST_1112,Female,45,Home & Kitchen,5,77.9,389.5,Suburb,2024,5,May,9,3,Thursday,35-44
+TXN_10278,2025-02-14,CUST_1612,Female,28,Electronics,5,333.68,1668.4,Downtown,2025,2,Feb,14,4,Friday,25-34
+TXN_10279,2024-04-04,CUST_1624,Female,39,Clothing,1,51.39,51.39,Downtown,2024,4,Apr,4,3,Thursday,35-44
+TXN_10280,2024-10-18,CUST_1951,Female,48,Clothing,2,53.45,106.9,Uptown,2024,10,Oct,18,4,Friday,45-54
+TXN_10281,2024-10-09,CUST_1080,Female,38,Clothing,2,45.11,90.22,Suburb,2024,10,Oct,9,2,Wednesday,35-44
+TXN_10282,2024-03-09,CUST_1698,Male,40,Home & Kitchen,2,90.88,181.76,Downtown,2024,3,Mar,9,5,Saturday,35-44
+TXN_10283,2024-01-11,CUST_1112,Female,34,Beauty,3,27.95,83.85,Suburb,2024,1,Jan,11,3,Thursday,25-34
+TXN_10284,2024-09-10,CUST_1001,Female,78,Beauty,3,23.72,71.16,Suburb,2024,9,Sep,10,1,Tuesday,65 and Over
+TXN_10285,2024-05-13,CUST_1641,Female,24,Home & Kitchen,1,79.9,79.9,Uptown,2024,5,May,13,0,Monday,Under 25
+TXN_10286,2024-01-23,CUST_1219,Female,38,Beauty,2,29.92,59.84,Downtown,2024,1,Jan,23,1,Tuesday,35-44
+TXN_10287,2024-12-11,CUST_1565,Male,19,Electronics,4,310.03,1240.12,Uptown,2024,12,Dec,11,2,Wednesday,Under 25
+TXN_10288,2024-10-28,CUST_1854,Male,72,Beauty,3,22.6,67.8,Suburb,2024,10,Oct,28,0,Monday,65 and Over
+TXN_10289,2024-12-28,CUST_1996,Other,41,Clothing,4,42.24,168.96,Downtown,2024,12,Dec,28,5,Saturday,35-44
+TXN_10290,2025-01-30,CUST_1735,Female,29,Electronics,3,343.38,1030.14,Uptown,2025,1,Jan,30,3,Thursday,25-34
+TXN_10291,2024-08-05,CUST_1224,Female,49,Electronics,3,316.75,950.25,Downtown,2024,8,Aug,5,0,Monday,45-54
+TXN_10292,2024-05-20,CUST_1384,Male,67,Beauty,4,27.52,110.08,Downtown,2024,5,May,20,0,Monday,65 and Over
+TXN_10293,2024-07-28,CUST_1402,Female,58,Beauty,2,27.02,54.04,Suburb,2024,7,Jul,28,6,Sunday,55-64
+TXN_10294,2025-04-04,CUST_1637,Female,40,Electronics,3,271.31,813.93,Downtown,2025,4,Apr,4,4,Friday,35-44
+TXN_10295,2024-12-21,CUST_1129,Female,61,Beauty,3,26.83,80.49,Downtown,2024,12,Dec,21,5,Saturday,55-64
+TXN_10296,2024-11-19,CUST_1052,Male,48,Home & Kitchen,3,98.6,295.8,Uptown,2024,11,Nov,19,1,Tuesday,45-54
+TXN_10299,2024-04-15,CUST_1671,Male,18,Beauty,1,25.04,25.04,Suburb,2024,4,Apr,15,0,Monday,Under 25
+TXN_10300,2025-01-12,CUST_1709,Female,62,Clothing,3,52.08,156.24,Downtown,2025,1,Jan,12,6,Sunday,55-64
+TXN_10301,2024-02-20,CUST_1415,Female,69,Beauty,3,29.43,88.29,Downtown,2024,2,Feb,20,1,Tuesday,65 and Over
+TXN_10302,2024-01-29,CUST_1246,Female,15,Electronics,2,337.46,674.92,Suburb,2024,1,Jan,29,0,Monday,Under 25
+TXN_10303,2025-04-06,CUST_1835,Female,44,Clothing,3,50.62,151.86,Suburb,2025,4,Apr,6,6,Sunday,35-44
+TXN_10304,2024-10-22,CUST_1438,Male,17,Beauty,5,29.49,147.45,Downtown,2024,10,Oct,22,1,Tuesday,Under 25
+TXN_10305,2024-10-23,CUST_1202,Male,35,Beauty,1,24.66,24.66,Downtown,2024,10,Oct,23,2,Wednesday,25-34
+TXN_10306,2025-02-10,CUST_1183,Male,63,Home & Kitchen,3,83.81,251.43,Uptown,2025,2,Feb,10,0,Monday,55-64
+TXN_10307,2025-02-08,CUST_1122,Male,76,Home & Kitchen,2,86.69,173.38,Downtown,2025,2,Feb,8,5,Saturday,65 and Over
+TXN_10308,2024-12-11,CUST_1400,Female,52,Beauty,5,26.25,131.25,Uptown,2024,12,Dec,11,2,Wednesday,45-54
+TXN_10309,2025-02-23,CUST_1766,Male,29,Beauty,5,25.44,127.2,Suburb,2025,2,Feb,23,6,Sunday,25-34
+TXN_10310,2024-06-30,CUST_1293,Female,66,Electronics,3,355.92,1067.76,Suburb,2024,6,Jun,30,6,Sunday,65 and Over
+TXN_10311,2024-01-01,CUST_1279,Other,60,Clothing,4,53.11,212.44,Downtown,2024,1,Jan,1,0,Monday,55-64
+TXN_10312,2025-01-05,CUST_1836,Female,39,Electronics,5,283.22,1416.1,Downtown,2025,1,Jan,5,6,Sunday,35-44
+TXN_10313,2025-03-06,CUST_1883,Female,35,Home & Kitchen,3,93.86,281.58,Uptown,2025,3,Mar,6,3,Thursday,25-34
+TXN_10314,2024-11-04,CUST_1609,Female,19,Clothing,4,44.14,176.56,Downtown,2024,11,Nov,4,0,Monday,Under 25
+TXN_10315,2024-05-16,CUST_1197,Female,61,Clothing,4,46.63,186.52,Downtown,2024,5,May,16,3,Thursday,55-64
+TXN_10316,2024-07-20,CUST_1981,Male,32,Clothing,5,44.8,224.0,Suburb,2024,7,Jul,20,5,Saturday,25-34
+TXN_10317,2025-03-11,CUST_1906,Male,35,Beauty,3,29.93,89.79,Downtown,2025,3,Mar,11,1,Tuesday,25-34
+TXN_10318,2024-11-08,CUST_1510,Female,37,Home & Kitchen,3,89.41,268.23,Suburb,2024,11,Nov,8,4,Friday,35-44
+TXN_10320,2024-08-31,CUST_1143,Female,54,Home & Kitchen,5,92.18,460.9,Suburb,2024,8,Aug,31,5,Saturday,45-54
+TXN_10321,2025-06-20,CUST_1608,Female,24,Clothing,4,46.7,186.8,Mall Area,2025,6,Jun,20,4,Friday,Under 25
+TXN_10323,2025-01-20,CUST_1123,Male,75,Home & Kitchen,2,93.16,186.32,Downtown,2025,1,Jan,20,0,Monday,65 and Over
+TXN_10324,2024-07-28,CUST_1186,Other,78,Clothing,3,49.02,147.06,Downtown,2024,7,Jul,28,6,Sunday,65 and Over
+TXN_10325,2025-04-19,CUST_1325,Female,19,Home & Kitchen,5,90.3,451.5,Suburb,2025,4,Apr,19,5,Saturday,Under 25
+TXN_10326,2025-02-21,CUST_1463,Male,67,Electronics,5,320.11,1600.55,Suburb,2025,2,Feb,21,4,Friday,65 and Over
+TXN_10327,2024-12-12,CUST_1348,Female,69,Electronics,5,353.66,1768.3,Downtown,2024,12,Dec,12,3,Thursday,65 and Over
+TXN_10328,2025-06-12,CUST_1770,Male,51,Home & Kitchen,5,87.64,438.2,Mall Area,2025,6,Jun,12,3,Thursday,45-54
+TXN_10329,2024-06-27,CUST_1659,Female,70,Electronics,2,306.47,612.94,Suburb,2024,6,Jun,27,3,Thursday,65 and Over
+TXN_10330,2024-06-30,CUST_1763,Female,73,Home & Kitchen,1,97.25,97.25,Downtown,2024,6,Jun,30,6,Sunday,65 and Over
+TXN_10331,2024-01-25,CUST_1954,Male,73,Home & Kitchen,1,89.97,89.97,Suburb,2024,1,Jan,25,3,Thursday,65 and Over
+TXN_10332,2024-06-28,CUST_1931,Other,16,Electronics,1,288.67,288.67,Downtown,2024,6,Jun,28,4,Friday,Under 25
+TXN_10333,2025-05-15,CUST_1402,Female,79,Clothing,5,51.82,259.1,Uptown,2025,5,May,15,3,Thursday,65 and Over
+TXN_10334,2024-06-09,CUST_1345,Male,74,Electronics,4,307.0,1228.0,Suburb,2024,6,Jun,9,6,Sunday,65 and Over
+TXN_10337,2024-03-03,CUST_1146,Male,25,Electronics,2,290.56,581.12,Uptown,2024,3,Mar,3,6,Sunday,Under 25
+TXN_10338,2024-06-04,CUST_1147,Male,53,Clothing,5,40.95,204.75,Suburb,2024,6,Jun,4,1,Tuesday,45-54
+TXN_10339,2025-04-13,CUST_1863,Male,77,Clothing,3,42.1,126.3,Mall Area,2025,4,Apr,13,6,Sunday,65 and Over
+TXN_10340,2024-02-18,CUST_1710,Male,78,Home & Kitchen,4,82.88,331.52,Downtown,2024,2,Feb,18,6,Sunday,65 and Over
+TXN_10342,2024-12-26,CUST_1488,Female,68,Beauty,1,26.78,26.78,Downtown,2024,12,Dec,26,3,Thursday,65 and Over
+TXN_10343,2024-05-27,CUST_1928,Male,72,Clothing,2,49.43,98.86,Suburb,2024,5,May,27,0,Monday,65 and Over
+TXN_10344,2024-12-07,CUST_1935,Female,70,Home & Kitchen,2,86.94,173.88,Downtown,2024,12,Dec,7,5,Saturday,65 and Over
+TXN_10345,2025-04-20,CUST_1639,Male,48,Clothing,5,40.7,203.5,Downtown,2025,4,Apr,20,6,Sunday,45-54
+TXN_10346,2024-03-03,CUST_1550,Other,45,Beauty,1,25.52,25.52,Suburb,2024,3,Mar,3,6,Sunday,35-44
+TXN_10347,2024-12-25,CUST_1337,Other,66,Home & Kitchen,4,81.16,324.64,Suburb,2024,12,Dec,25,2,Wednesday,65 and Over
+TXN_10348,2024-11-22,CUST_1871,Male,15,Clothing,2,53.79,107.58,Downtown,2024,11,Nov,22,4,Friday,Under 25
+TXN_10349,2024-05-20,CUST_1640,Female,69,Beauty,3,27.0,81.0,Suburb,2024,5,May,20,0,Monday,65 and Over
+TXN_10350,2024-08-02,CUST_1778,Female,36,Home & Kitchen,4,95.6,382.4,Uptown,2024,8,Aug,2,4,Friday,35-44
+TXN_10351,2025-03-10,CUST_1987,Male,54,Home & Kitchen,2,92.08,184.16,Downtown,2025,3,Mar,10,0,Monday,45-54
+TXN_10352,2024-11-13,CUST_1952,Male,15,Beauty,1,22.62,22.62,Downtown,2024,11,Nov,13,2,Wednesday,Under 25
+TXN_10354,2024-10-11,CUST_1945,Female,77,Clothing,2,46.12,92.24,Uptown,2024,10,Oct,11,4,Friday,65 and Over
+TXN_10355,2024-10-31,CUST_1150,Other,68,Electronics,4,278.44,1113.76,Uptown,2024,10,Oct,31,3,Thursday,65 and Over
+TXN_10356,2025-03-04,CUST_1414,Female,56,Beauty,4,26.73,106.92,Downtown,2025,3,Mar,4,1,Tuesday,55-64
+TXN_10357,2025-04-21,CUST_1989,Female,35,Electronics,3,335.87,1007.61,Downtown,2025,4,Apr,21,0,Monday,25-34
+TXN_10358,2024-10-12,CUST_1297,Female,36,Home & Kitchen,2,100.6,201.2,Uptown,2024,10,Oct,12,5,Saturday,35-44
+TXN_10359,2024-05-23,CUST_1610,Female,52,Electronics,5,321.41,1607.05,Mall Area,2024,5,May,23,3,Thursday,45-54
+TXN_10360,2025-02-27,CUST_1262,Female,22,Electronics,1,294.77,294.77,Suburb,2025,2,Feb,27,3,Thursday,Under 25
+TXN_10361,2024-01-19,CUST_1763,Male,76,Clothing,5,50.06,250.3,Mall Area,2024,1,Jan,19,4,Friday,65 and Over
+TXN_10363,2025-01-05,CUST_1345,Female,31,Electronics,2,305.92,611.84,Uptown,2025,1,Jan,5,6,Sunday,25-34
+TXN_10364,2024-06-23,CUST_1623,Male,31,Clothing,4,46.01,184.04,Downtown,2024,6,Jun,23,6,Sunday,25-34
+TXN_10366,2025-05-16,CUST_1880,Male,31,Electronics,5,313.08,1565.4,Downtown,2025,5,May,16,4,Friday,25-34
+TXN_10367,2024-04-22,CUST_1001,Female,52,Electronics,1,297.86,297.86,Uptown,2024,4,Apr,22,0,Monday,45-54
+TXN_10368,2024-04-23,CUST_1896,Female,59,Home & Kitchen,2,97.18,194.36,Mall Area,2024,4,Apr,23,1,Tuesday,55-64
+TXN_10369,2024-08-09,CUST_1303,Male,20,Clothing,5,51.38,256.9,Suburb,2024,8,Aug,9,4,Friday,Under 25
+TXN_10370,2024-09-20,CUST_1253,Male,49,Electronics,3,335.92,1007.76,Downtown,2024,9,Sep,20,4,Friday,45-54
+TXN_10371,2024-02-24,CUST_1651,Male,28,Home & Kitchen,3,93.83,281.49,Downtown,2024,2,Feb,24,5,Saturday,25-34
+TXN_10372,2025-04-02,CUST_1452,Female,75,Home & Kitchen,2,96.11,192.22,Downtown,2025,4,Apr,2,2,Wednesday,65 and Over
+TXN_10373,2024-06-10,CUST_1036,Male,29,Beauty,4,26.05,104.2,Downtown,2024,6,Jun,10,0,Monday,25-34
+TXN_10374,2025-01-14,CUST_1159,Female,68,Clothing,5,41.96,209.8,Suburb,2025,1,Jan,14,1,Tuesday,65 and Over
+TXN_10375,2024-03-27,CUST_1008,Male,41,Home & Kitchen,2,101.28,202.56,Mall Area,2024,3,Mar,27,2,Wednesday,35-44
+TXN_10376,2024-02-24,CUST_1232,Other,27,Home & Kitchen,1,84.56,84.56,Downtown,2024,2,Feb,24,5,Saturday,25-34
+TXN_10377,2025-04-20,CUST_1098,Other,45,Beauty,3,27.25,81.75,Downtown,2025,4,Apr,20,6,Sunday,35-44
+TXN_10379,2025-01-25,CUST_1815,Female,74,Clothing,4,41.78,167.12,Downtown,2025,1,Jan,25,5,Saturday,65 and Over
+TXN_10380,2024-12-14,CUST_1207,Female,20,Beauty,5,24.93,124.65,Uptown,2024,12,Dec,14,5,Saturday,Under 25
+TXN_10381,2024-01-08,CUST_1130,Female,72,Electronics,4,273.36,1093.44,Downtown,2024,1,Jan,8,0,Monday,65 and Over
+TXN_10382,2024-11-08,CUST_1403,Male,63,Clothing,1,42.03,42.03,Downtown,2024,11,Nov,8,4,Friday,55-64
+TXN_10383,2025-03-18,CUST_1151,Male,37,Home & Kitchen,3,101.95,305.85,Downtown,2025,3,Mar,18,1,Tuesday,35-44
+TXN_10384,2024-11-23,CUST_1053,Male,48,Beauty,2,22.86,45.72,Downtown,2024,11,Nov,23,5,Saturday,45-54
+TXN_10385,2024-02-23,CUST_1119,Male,40,Clothing,5,49.25,246.25,Suburb,2024,2,Feb,23,4,Friday,35-44
+TXN_10386,2024-08-26,CUST_1672,Male,61,Beauty,3,23.59,70.77,Downtown,2024,8,Aug,26,0,Monday,55-64
+TXN_10387,2024-08-16,CUST_1919,Female,19,Electronics,1,357.19,357.19,Suburb,2024,8,Aug,16,4,Friday,Under 25
+TXN_10388,2024-02-20,CUST_1627,Other,34,Clothing,5,51.16,255.8,Suburb,2024,2,Feb,20,1,Tuesday,25-34
+TXN_10389,2024-09-20,CUST_1586,Male,20,Beauty,2,25.09,50.18,Downtown,2024,9,Sep,20,4,Friday,Under 25
+TXN_10391,2024-04-05,CUST_1967,Male,78,Electronics,2,340.63,681.26,Suburb,2024,4,Apr,5,4,Friday,65 and Over
+TXN_10392,2024-03-28,CUST_1419,Female,32,Home & Kitchen,2,99.8,199.6,Suburb,2024,3,Mar,28,3,Thursday,25-34
+TXN_10393,2024-03-18,CUST_1421,Female,18,Electronics,3,359.98,1079.94,Mall Area,2024,3,Mar,18,0,Monday,Under 25
+TXN_10394,2024-10-14,CUST_1103,Female,31,Clothing,2,50.8,101.6,Downtown,2024,10,Oct,14,0,Monday,25-34
+TXN_10395,2024-04-29,CUST_1851,Other,28,Home & Kitchen,4,83.16,332.64,Downtown,2024,4,Apr,29,0,Monday,25-34
+TXN_10396,2025-05-05,CUST_1253,Male,27,Beauty,5,29.23,146.15,Downtown,2025,5,May,5,0,Monday,25-34
+TXN_10397,2025-03-27,CUST_1226,Female,21,Beauty,3,22.7,68.1,Suburb,2025,3,Mar,27,3,Thursday,Under 25
+TXN_10398,2025-05-14,CUST_1111,Female,58,Home & Kitchen,4,91.91,367.64,Suburb,2025,5,May,14,2,Wednesday,55-64
+TXN_10399,2024-06-13,CUST_1509,Male,29,Electronics,2,291.06,582.12,Uptown,2024,6,Jun,13,3,Thursday,25-34
+TXN_10401,2025-04-13,CUST_1098,Male,77,Clothing,4,40.98,163.92,Downtown,2025,4,Apr,13,6,Sunday,65 and Over
+TXN_10402,2024-01-07,CUST_1152,Female,49,Home & Kitchen,3,85.48,256.44,Suburb,2024,1,Jan,7,6,Sunday,45-54
+TXN_10404,2024-05-30,CUST_1913,Male,33,Beauty,3,28.54,85.62,Downtown,2024,5,May,30,3,Thursday,25-34
+TXN_10405,2024-03-25,CUST_1895,Female,34,Clothing,1,50.68,50.68,Suburb,2024,3,Mar,25,0,Monday,25-34
+TXN_10406,2024-05-26,CUST_1877,Female,49,Clothing,4,44.68,178.72,Mall Area,2024,5,May,26,6,Sunday,45-54
+TXN_10407,2025-01-15,CUST_1337,Male,46,Beauty,3,24.92,74.76,Uptown,2025,1,Jan,15,2,Wednesday,45-54
+TXN_10408,2024-10-11,CUST_1705,Male,62,Beauty,3,24.73,74.19,Uptown,2024,10,Oct,11,4,Friday,55-64
+TXN_10409,2024-03-22,CUST_1821,Female,58,Beauty,5,23.53,117.65,Downtown,2024,3,Mar,22,4,Friday,55-64
+TXN_10410,2025-05-28,CUST_1162,Male,38,Clothing,2,52.83,105.66,Suburb,2025,5,May,28,2,Wednesday,35-44
+TXN_10411,2025-06-06,CUST_1719,Male,75,Clothing,4,48.06,192.24,Downtown,2025,6,Jun,6,4,Friday,65 and Over
+TXN_10412,2025-01-20,CUST_1956,Female,31,Beauty,4,27.21,108.84,Suburb,2025,1,Jan,20,0,Monday,25-34
+TXN_10413,2025-04-15,CUST_1680,Female,64,Home & Kitchen,3,83.96,251.88,Downtown,2025,4,Apr,15,1,Tuesday,55-64
+TXN_10414,2024-04-28,CUST_1995,Male,79,Beauty,3,28.02,84.06,Uptown,2024,4,Apr,28,6,Sunday,65 and Over
+TXN_10415,2025-01-30,CUST_1160,Female,46,Home & Kitchen,2,85.31,170.62,Uptown,2025,1,Jan,30,3,Thursday,45-54
+TXN_10416,2025-06-15,CUST_1579,Female,50,Home & Kitchen,5,79.1,395.5,Suburb,2025,6,Jun,15,6,Sunday,45-54
+TXN_10417,2024-09-17,CUST_1800,Female,27,Clothing,2,41.34,82.68,Downtown,2024,9,Sep,17,1,Tuesday,25-34
+TXN_10418,2024-09-12,CUST_1397,Female,72,Beauty,2,23.19,46.38,Downtown,2024,9,Sep,12,3,Thursday,65 and Over
+TXN_10419,2024-08-13,CUST_1276,Male,28,Home & Kitchen,3,77.94,233.82,Uptown,2024,8,Aug,13,1,Tuesday,25-34
+TXN_10420,2024-02-22,CUST_1815,Male,51,Beauty,1,28.82,28.82,Suburb,2024,2,Feb,22,3,Thursday,45-54
+TXN_10421,2025-05-14,CUST_1915,Male,54,Home & Kitchen,4,89.81,359.24,Uptown,2025,5,May,14,2,Wednesday,45-54
+TXN_10422,2025-05-20,CUST_1503,Female,73,Beauty,5,24.75,123.75,Downtown,2025,5,May,20,1,Tuesday,65 and Over
+TXN_10423,2024-12-29,CUST_1895,Male,30,Clothing,4,44.17,176.68,Suburb,2024,12,Dec,29,6,Sunday,25-34
+TXN_10424,2024-10-06,CUST_1391,Female,76,Electronics,1,288.56,288.56,Uptown,2024,10,Oct,6,6,Sunday,65 and Over
+TXN_10425,2024-06-06,CUST_1134,Male,18,Clothing,3,45.04,135.12,Suburb,2024,6,Jun,6,3,Thursday,Under 25
+TXN_10426,2024-02-28,CUST_1194,Male,59,Home & Kitchen,5,88.09,440.45,Suburb,2024,2,Feb,28,2,Wednesday,55-64
+TXN_10428,2024-04-24,CUST_1639,Male,45,Clothing,3,50.98,152.94,Downtown,2024,4,Apr,24,2,Wednesday,35-44
+TXN_10429,2024-07-27,CUST_1032,Male,17,Home & Kitchen,5,78.02,390.1,Downtown,2024,7,Jul,27,5,Saturday,Under 25
+TXN_10430,2025-06-09,CUST_1687,Female,22,Clothing,1,45.61,45.61,Suburb,2025,6,Jun,9,0,Monday,Under 25
+TXN_10431,2025-06-04,CUST_1459,Male,38,Clothing,3,52.3,156.9,Downtown,2025,6,Jun,4,2,Wednesday,35-44
+TXN_10433,2024-10-07,CUST_1882,Female,57,Beauty,1,28.59,28.59,Uptown,2024,10,Oct,7,0,Monday,55-64
+TXN_10434,2024-12-24,CUST_1469,Male,45,Electronics,1,274.75,274.75,Uptown,2024,12,Dec,24,1,Tuesday,35-44
+TXN_10436,2024-10-04,CUST_1021,Female,22,Clothing,2,41.88,83.76,Downtown,2024,10,Oct,4,4,Friday,Under 25
+TXN_10437,2024-08-22,CUST_1749,Male,71,Clothing,3,51.38,154.14,Downtown,2024,8,Aug,22,3,Thursday,65 and Over
+TXN_10438,2025-05-08,CUST_1669,Male,44,Clothing,4,46.87,187.48,Uptown,2025,5,May,8,3,Thursday,35-44
+TXN_10439,2024-01-04,CUST_1037,Male,32,Clothing,2,46.43,92.86,Downtown,2024,1,Jan,4,3,Thursday,25-34
+TXN_10440,2025-03-17,CUST_1229,Female,53,Electronics,5,333.53,1667.65,Suburb,2025,3,Mar,17,0,Monday,45-54
+TXN_10441,2024-01-29,CUST_1364,Male,74,Clothing,4,49.31,197.24,Uptown,2024,1,Jan,29,0,Monday,65 and Over
+TXN_10442,2024-04-18,CUST_1562,Female,57,Electronics,1,302.25,302.25,Downtown,2024,4,Apr,18,3,Thursday,55-64
+TXN_10443,2024-03-15,CUST_1437,Female,59,Clothing,3,49.18,147.54,Downtown,2024,3,Mar,15,4,Friday,55-64
+TXN_10444,2024-05-25,CUST_1775,Female,37,Home & Kitchen,3,98.43,295.29,Suburb,2024,5,May,25,5,Saturday,35-44
+TXN_10445,2024-05-07,CUST_1282,Male,20,Beauty,5,25.75,128.75,Uptown,2024,5,May,7,1,Tuesday,Under 25
+TXN_10447,2024-12-21,CUST_1225,Female,18,Electronics,3,270.89,812.67,Mall Area,2024,12,Dec,21,5,Saturday,Under 25
+TXN_10448,2024-02-10,CUST_1276,Male,37,Electronics,1,343.82,343.82,Suburb,2024,2,Feb,10,5,Saturday,35-44
+TXN_10449,2024-02-03,CUST_1797,Male,20,Clothing,4,43.75,175.0,Mall Area,2024,2,Feb,3,5,Saturday,Under 25
+TXN_10450,2024-01-17,CUST_1608,Male,46,Electronics,4,334.39,1337.56,Downtown,2024,1,Jan,17,2,Wednesday,45-54
+TXN_10451,2024-06-01,CUST_1283,Male,32,Clothing,5,44.97,224.85,Downtown,2024,6,Jun,1,5,Saturday,25-34
+TXN_10452,2025-01-12,CUST_1878,Female,29,Electronics,2,319.96,639.92,Uptown,2025,1,Jan,12,6,Sunday,25-34
+TXN_10453,2024-12-07,CUST_1959,Male,54,Home & Kitchen,5,90.09,450.45,Uptown,2024,12,Dec,7,5,Saturday,45-54
+TXN_10454,2024-01-27,CUST_1480,Male,20,Clothing,3,53.34,160.02,Suburb,2024,1,Jan,27,5,Saturday,Under 25
+TXN_10455,2024-10-13,CUST_1452,Male,77,Electronics,2,339.99,679.98,Uptown,2024,10,Oct,13,6,Sunday,65 and Over
+TXN_10456,2024-06-16,CUST_1828,Female,25,Home & Kitchen,2,99.27,198.54,Uptown,2024,6,Jun,16,6,Sunday,Under 25
+TXN_10457,2024-09-24,CUST_1815,Female,57,Clothing,5,47.66,238.3,Downtown,2024,9,Sep,24,1,Tuesday,55-64
+TXN_10458,2025-03-30,CUST_1658,Male,31,Electronics,3,346.53,1039.59,Suburb,2025,3,Mar,30,6,Sunday,25-34
+TXN_10459,2025-02-04,CUST_1515,Female,18,Clothing,1,43.74,43.74,Uptown,2025,2,Feb,4,1,Tuesday,Under 25
+TXN_10460,2025-04-20,CUST_1546,Female,77,Clothing,2,43.61,87.22,Downtown,2025,4,Apr,20,6,Sunday,65 and Over
+TXN_10462,2024-12-28,CUST_1048,Female,19,Electronics,4,352.21,1408.84,Uptown,2024,12,Dec,28,5,Saturday,Under 25
+TXN_10465,2024-01-29,CUST_1171,Male,36,Electronics,4,338.67,1354.68,Mall Area,2024,1,Jan,29,0,Monday,35-44
+TXN_10466,2024-05-28,CUST_1219,Male,79,Home & Kitchen,4,100.84,403.36,Suburb,2024,5,May,28,1,Tuesday,65 and Over
+TXN_10467,2024-10-22,CUST_1157,Other,36,Beauty,4,29.72,118.88,Uptown,2024,10,Oct,22,1,Tuesday,35-44
+TXN_10468,2024-01-11,CUST_1476,Male,25,Clothing,3,43.17,129.51,Uptown,2024,1,Jan,11,3,Thursday,Under 25
+TXN_10469,2025-05-26,CUST_1045,Male,17,Clothing,2,49.74,99.48,Downtown,2025,5,May,26,0,Monday,Under 25
+TXN_10471,2024-07-05,CUST_1517,Female,74,Home & Kitchen,3,88.81,266.43,Downtown,2024,7,Jul,5,4,Friday,65 and Over
+TXN_10472,2024-08-14,CUST_1098,Male,28,Electronics,5,336.63,1683.15,Downtown,2024,8,Aug,14,2,Wednesday,25-34
+TXN_10473,2024-11-05,CUST_1891,Male,32,Electronics,2,344.41,688.82,Suburb,2024,11,Nov,5,1,Tuesday,25-34
+TXN_10475,2024-02-24,CUST_1036,Female,61,Clothing,3,49.67,149.01,Suburb,2024,2,Feb,24,5,Saturday,55-64
+TXN_10476,2025-02-09,CUST_1279,Male,61,Clothing,5,40.89,204.45,Downtown,2025,2,Feb,9,6,Sunday,55-64
+TXN_10477,2024-03-09,CUST_1348,Male,44,Electronics,4,279.71,1118.84,Downtown,2024,3,Mar,9,5,Saturday,35-44
+TXN_10479,2024-10-15,CUST_1301,Male,42,Clothing,3,47.52,142.56,Suburb,2024,10,Oct,15,1,Tuesday,35-44
+TXN_10480,2024-05-27,CUST_1180,Female,39,Electronics,3,320.5,961.5,Downtown,2024,5,May,27,0,Monday,35-44
+TXN_10481,2025-04-11,CUST_1606,Female,72,Home & Kitchen,3,96.66,289.98,Suburb,2025,4,Apr,11,4,Friday,65 and Over
+TXN_10482,2024-08-31,CUST_1098,Male,55,Electronics,3,297.95,893.85,Downtown,2024,8,Aug,31,5,Saturday,45-54
+TXN_10483,2025-05-05,CUST_1699,Female,39,Clothing,3,49.83,149.49,Downtown,2025,5,May,5,0,Monday,35-44
+TXN_10484,2025-05-21,CUST_1992,Female,62,Beauty,1,29.07,29.07,Uptown,2025,5,May,21,2,Wednesday,55-64
+TXN_10485,2024-12-30,CUST_1115,Male,24,Clothing,3,45.94,137.82,Downtown,2024,12,Dec,30,0,Monday,Under 25
+TXN_10486,2025-04-26,CUST_1190,Female,25,Beauty,3,26.63,79.89,Suburb,2025,4,Apr,26,5,Saturday,Under 25
+TXN_10487,2024-07-19,CUST_1252,Female,35,Home & Kitchen,2,79.42,158.84,Downtown,2024,7,Jul,19,4,Friday,25-34
+TXN_10488,2024-06-02,CUST_1980,Female,59,Electronics,2,340.31,680.62,Downtown,2024,6,Jun,2,6,Sunday,55-64
+TXN_10490,2025-05-15,CUST_1982,Other,78,Clothing,3,43.16,129.48,Mall Area,2025,5,May,15,3,Thursday,65 and Over
+TXN_10491,2024-03-13,CUST_1160,Male,78,Clothing,5,41.93,209.65,Suburb,2024,3,Mar,13,2,Wednesday,65 and Over
+TXN_10492,2024-10-22,CUST_1255,Male,16,Clothing,2,47.24,94.48,Mall Area,2024,10,Oct,22,1,Tuesday,Under 25
+TXN_10494,2024-08-04,CUST_1127,Male,68,Beauty,2,26.79,53.58,Suburb,2024,8,Aug,4,6,Sunday,65 and Over
+TXN_10495,2024-03-01,CUST_1017,Female,30,Beauty,5,26.19,130.95,Downtown,2024,3,Mar,1,4,Friday,25-34
+TXN_10496,2024-02-11,CUST_1792,Male,32,Home & Kitchen,1,100.41,100.41,Downtown,2024,2,Feb,11,6,Sunday,25-34
+TXN_10497,2024-01-25,CUST_1734,Male,73,Home & Kitchen,4,77.0,308.0,Downtown,2024,1,Jan,25,3,Thursday,65 and Over
+TXN_10498,2024-02-08,CUST_1565,Female,30,Beauty,5,23.31,116.55,Downtown,2024,2,Feb,8,3,Thursday,25-34
+TXN_10499,2024-05-10,CUST_1569,Male,20,Beauty,3,27.15,81.45,Suburb,2024,5,May,10,4,Friday,Under 25
+TXN_10501,2024-08-16,CUST_1871,Male,61,Clothing,5,49.4,247.0,Downtown,2024,8,Aug,16,4,Friday,55-64
+TXN_10502,2024-04-17,CUST_1685,Male,62,Electronics,1,358.42,358.42,Downtown,2024,4,Apr,17,2,Wednesday,55-64
+TXN_10503,2024-06-20,CUST_1791,Male,56,Beauty,1,23.51,23.51,Suburb,2024,6,Jun,20,3,Thursday,55-64
+TXN_10504,2025-03-10,CUST_1625,Female,74,Clothing,3,52.22,156.66,Suburb,2025,3,Mar,10,0,Monday,65 and Over
+TXN_10505,2025-04-22,CUST_1287,Male,18,Electronics,5,270.16,1350.8,Uptown,2025,4,Apr,22,1,Tuesday,Under 25
+TXN_10506,2024-04-11,CUST_1942,Male,16,Electronics,2,300.64,601.28,Downtown,2024,4,Apr,11,3,Thursday,Under 25
+TXN_10507,2025-06-07,CUST_1853,Female,73,Clothing,4,47.57,190.28,Downtown,2025,6,Jun,7,5,Saturday,65 and Over
+TXN_10508,2024-10-01,CUST_1662,Female,41,Clothing,2,45.02,90.04,Downtown,2024,10,Oct,1,1,Tuesday,35-44
+TXN_10509,2024-02-13,CUST_1961,Male,41,Clothing,3,40.77,122.31,Uptown,2024,2,Feb,13,1,Tuesday,35-44
+TXN_10510,2024-01-17,CUST_1638,Female,21,Beauty,3,27.71,83.13,Downtown,2024,1,Jan,17,2,Wednesday,Under 25
+TXN_10511,2024-11-25,CUST_1154,Male,77,Clothing,5,43.61,218.05,Suburb,2024,11,Nov,25,0,Monday,65 and Over
+TXN_10512,2025-05-11,CUST_1489,Female,60,Beauty,2,28.18,56.36,Suburb,2025,5,May,11,6,Sunday,55-64
+TXN_10513,2024-01-12,CUST_1385,Female,77,Electronics,4,332.01,1328.04,Downtown,2024,1,Jan,12,4,Friday,65 and Over
+TXN_10515,2024-08-03,CUST_1784,Female,27,Clothing,4,53.07,212.28,Downtown,2024,8,Aug,3,5,Saturday,25-34
+TXN_10516,2024-12-04,CUST_1103,Male,57,Clothing,5,45.98,229.9,Uptown,2024,12,Dec,4,2,Wednesday,55-64
+TXN_10518,2025-04-29,CUST_1392,Male,77,Clothing,5,46.81,234.05,Suburb,2025,4,Apr,29,1,Tuesday,65 and Over
+TXN_10519,2025-01-08,CUST_1810,Female,50,Electronics,5,342.97,1714.85,Suburb,2025,1,Jan,8,2,Wednesday,45-54
+TXN_10520,2024-07-18,CUST_1245,Female,22,Clothing,3,53.01,159.03,Suburb,2024,7,Jul,18,3,Thursday,Under 25
+TXN_10521,2025-06-20,CUST_1175,Female,50,Clothing,1,50.38,50.38,Suburb,2025,6,Jun,20,4,Friday,45-54
+TXN_10522,2025-04-10,CUST_1038,Male,42,Beauty,2,23.3,46.6,Downtown,2025,4,Apr,10,3,Thursday,35-44
+TXN_10523,2024-03-29,CUST_1476,Female,61,Home & Kitchen,1,101.46,101.46,Downtown,2024,3,Mar,29,4,Friday,55-64
+TXN_10524,2024-09-24,CUST_1681,Female,44,Clothing,4,53.04,212.16,Downtown,2024,9,Sep,24,1,Tuesday,35-44
+TXN_10525,2025-05-03,CUST_1758,Female,37,Home & Kitchen,1,80.66,80.66,Suburb,2025,5,May,3,5,Saturday,35-44
+TXN_10526,2025-06-21,CUST_1537,Female,30,Clothing,3,45.12,135.36,Downtown,2025,6,Jun,21,5,Saturday,25-34
+TXN_10528,2024-10-14,CUST_1817,Male,66,Beauty,2,28.21,56.42,Downtown,2024,10,Oct,14,0,Monday,65 and Over
+TXN_10529,2024-01-16,CUST_1920,Male,51,Beauty,1,22.53,22.53,Mall Area,2024,1,Jan,16,1,Tuesday,45-54
+TXN_10530,2025-02-04,CUST_1407,Female,43,Clothing,4,47.61,190.44,Downtown,2025,2,Feb,4,1,Tuesday,35-44
+TXN_10533,2025-01-25,CUST_1505,Female,60,Electronics,3,279.16,837.48,Suburb,2025,1,Jan,25,5,Saturday,55-64
+TXN_10534,2024-11-30,CUST_1902,Other,66,Clothing,4,40.57,162.28,Mall Area,2024,11,Nov,30,5,Saturday,65 and Over
+TXN_10535,2025-06-02,CUST_1824,Male,33,Clothing,5,49.42,247.1,Downtown,2025,6,Jun,2,0,Monday,25-34
+TXN_10536,2024-05-16,CUST_1035,Female,35,Clothing,1,46.62,46.62,Downtown,2024,5,May,16,3,Thursday,25-34
+TXN_10537,2025-05-12,CUST_1684,Female,78,Electronics,3,302.39,907.17,Suburb,2025,5,May,12,0,Monday,65 and Over
+TXN_10539,2024-08-10,CUST_1320,Female,41,Home & Kitchen,2,96.67,193.34,Downtown,2024,8,Aug,10,5,Saturday,35-44
+TXN_10542,2025-03-18,CUST_1399,Female,34,Beauty,5,23.28,116.4,Uptown,2025,3,Mar,18,1,Tuesday,25-34
+TXN_10543,2025-05-04,CUST_1653,Male,39,Home & Kitchen,4,79.82,319.28,Downtown,2025,5,May,4,6,Sunday,35-44
+TXN_10544,2024-09-29,CUST_1971,Male,77,Clothing,4,43.34,173.36,Downtown,2024,9,Sep,29,6,Sunday,65 and Over
+TXN_10545,2025-06-09,CUST_1882,Female,50,Clothing,5,46.93,234.65,Mall Area,2025,6,Jun,9,0,Monday,45-54
+TXN_10546,2024-06-07,CUST_1470,Female,16,Home & Kitchen,2,77.39,154.78,Mall Area,2024,6,Jun,7,4,Friday,Under 25
+TXN_10547,2024-05-31,CUST_1142,Other,36,Clothing,3,48.55,145.65,Suburb,2024,5,May,31,4,Friday,35-44
+TXN_10548,2024-07-06,CUST_1091,Female,30,Clothing,1,46.98,46.98,Downtown,2024,7,Jul,6,5,Saturday,25-34
+TXN_10549,2024-04-07,CUST_1353,Male,32,Electronics,4,275.64,1102.56,Downtown,2024,4,Apr,7,6,Sunday,25-34
+TXN_10550,2024-05-10,CUST_1833,Male,68,Electronics,3,314.53,943.59,Suburb,2024,5,May,10,4,Friday,65 and Over
+TXN_10551,2024-06-19,CUST_1799,Male,44,Home & Kitchen,5,99.09,495.45,Downtown,2024,6,Jun,19,2,Wednesday,35-44
+TXN_10553,2024-12-29,CUST_1958,Male,33,Clothing,3,42.4,127.2,Downtown,2024,12,Dec,29,6,Sunday,25-34
+TXN_10554,2024-02-08,CUST_1853,Male,48,Electronics,5,286.14,1430.7,Uptown,2024,2,Feb,8,3,Thursday,45-54
+TXN_10555,2025-06-10,CUST_1050,Male,27,Clothing,1,40.84,40.84,Downtown,2025,6,Jun,10,1,Tuesday,25-34
+TXN_10556,2025-05-11,CUST_1664,Female,57,Clothing,3,51.44,154.32,Suburb,2025,5,May,11,6,Sunday,55-64
+TXN_10557,2025-05-30,CUST_1697,Male,76,Electronics,5,281.48,1407.4,Suburb,2025,5,May,30,4,Friday,65 and Over
+TXN_10558,2024-12-14,CUST_1574,Female,36,Home & Kitchen,1,93.64,93.64,Suburb,2024,12,Dec,14,5,Saturday,35-44
+TXN_10559,2025-01-31,CUST_1189,Female,66,Electronics,1,310.24,310.24,Suburb,2025,1,Jan,31,4,Friday,65 and Over
+TXN_10560,2024-06-09,CUST_1124,Male,66,Clothing,2,51.09,102.18,Downtown,2024,6,Jun,9,6,Sunday,65 and Over
+TXN_10561,2024-01-16,CUST_1149,Male,50,Beauty,3,26.41,79.23,Suburb,2024,1,Jan,16,1,Tuesday,45-54
+TXN_10562,2025-05-07,CUST_1313,Male,33,Clothing,4,51.71,206.84,Uptown,2025,5,May,7,2,Wednesday,25-34
+TXN_10563,2025-03-01,CUST_1569,Male,52,Home & Kitchen,1,94.31,94.31,Suburb,2025,3,Mar,1,5,Saturday,45-54
+TXN_10564,2024-04-17,CUST_1341,Female,71,Beauty,5,22.65,113.25,Mall Area,2024,4,Apr,17,2,Wednesday,65 and Over
+TXN_10565,2025-03-25,CUST_1304,Male,34,Beauty,1,26.35,26.35,Uptown,2025,3,Mar,25,1,Tuesday,25-34
+TXN_10566,2024-11-06,CUST_1691,Male,23,Electronics,5,281.22,1406.1,Uptown,2024,11,Nov,6,2,Wednesday,Under 25
+TXN_10567,2024-06-18,CUST_1681,Male,46,Electronics,4,338.78,1355.12,Downtown,2024,6,Jun,18,1,Tuesday,45-54
+TXN_10569,2024-09-07,CUST_1782,Female,64,Clothing,4,48.82,195.28,Suburb,2024,9,Sep,7,5,Saturday,55-64
+TXN_10570,2024-05-20,CUST_1053,Female,19,Beauty,1,27.3,27.3,Downtown,2024,5,May,20,0,Monday,Under 25
+TXN_10571,2024-09-30,CUST_1443,Male,34,Home & Kitchen,4,100.62,402.48,Suburb,2024,9,Sep,30,0,Monday,25-34
+TXN_10572,2025-02-19,CUST_1612,Female,51,Beauty,2,25.36,50.72,Downtown,2025,2,Feb,19,2,Wednesday,45-54
+TXN_10573,2024-02-08,CUST_1992,Female,36,Home & Kitchen,2,80.88,161.76,Suburb,2024,2,Feb,8,3,Thursday,35-44
+TXN_10574,2024-01-29,CUST_1263,Female,72,Beauty,4,23.29,93.16,Suburb,2024,1,Jan,29,0,Monday,65 and Over
+TXN_10576,2024-11-13,CUST_1571,Male,48,Clothing,1,50.11,50.11,Mall Area,2024,11,Nov,13,2,Wednesday,45-54
+TXN_10577,2024-09-01,CUST_1619,Female,56,Beauty,2,27.54,55.08,Downtown,2024,9,Sep,1,6,Sunday,55-64
+TXN_10579,2025-03-15,CUST_1102,Male,21,Electronics,2,279.99,559.98,Downtown,2025,3,Mar,15,5,Saturday,Under 25
+TXN_10580,2024-08-26,CUST_1195,Male,33,Clothing,3,46.29,138.87,Uptown,2024,8,Aug,26,0,Monday,25-34
+TXN_10581,2025-01-11,CUST_1773,Other,45,Home & Kitchen,1,90.94,90.94,Suburb,2025,1,Jan,11,5,Saturday,35-44
+TXN_10582,2024-09-22,CUST_1876,Male,49,Electronics,4,295.61,1182.44,Suburb,2024,9,Sep,22,6,Sunday,45-54
+TXN_10583,2024-12-24,CUST_1991,Female,71,Beauty,4,25.02,100.08,Downtown,2024,12,Dec,24,1,Tuesday,65 and Over
+TXN_10584,2024-12-05,CUST_1883,Other,75,Home & Kitchen,1,91.18,91.18,Suburb,2024,12,Dec,5,3,Thursday,65 and Over
+TXN_10585,2025-01-23,CUST_1349,Female,45,Clothing,5,42.19,210.95,Downtown,2025,1,Jan,23,3,Thursday,35-44
+TXN_10586,2024-01-03,CUST_1046,Male,67,Electronics,3,271.12,813.36,Uptown,2024,1,Jan,3,2,Wednesday,65 and Over
+TXN_10587,2025-03-04,CUST_1866,Female,46,Electronics,5,274.06,1370.3,Uptown,2025,3,Mar,4,1,Tuesday,45-54
+TXN_10588,2024-05-21,CUST_1822,Male,73,Beauty,3,29.04,87.12,Uptown,2024,5,May,21,1,Tuesday,65 and Over
+TXN_10589,2025-01-10,CUST_1935,Female,24,Beauty,1,25.77,25.77,Uptown,2025,1,Jan,10,4,Friday,Under 25
+TXN_10591,2024-05-25,CUST_1655,Female,74,Clothing,2,50.79,101.58,Uptown,2024,5,May,25,5,Saturday,65 and Over
+TXN_10593,2025-03-07,CUST_1369,Female,30,Electronics,1,312.34,312.34,Suburb,2025,3,Mar,7,4,Friday,25-34
+TXN_10594,2025-02-02,CUST_1635,Female,30,Beauty,3,30.0,90.0,Downtown,2025,2,Feb,2,6,Sunday,25-34
+TXN_10596,2024-05-19,CUST_1669,Female,53,Clothing,4,48.95,195.8,Suburb,2024,5,May,19,6,Sunday,45-54
+TXN_10597,2024-07-05,CUST_1658,Male,45,Clothing,1,49.29,49.29,Suburb,2024,7,Jul,5,4,Friday,35-44
+TXN_10598,2024-03-01,CUST_1656,Female,15,Electronics,3,347.67,1043.01,Downtown,2024,3,Mar,1,4,Friday,Under 25
+TXN_10599,2025-01-14,CUST_1119,Male,25,Electronics,2,275.66,551.32,Uptown,2025,1,Jan,14,1,Tuesday,Under 25
+TXN_10600,2025-03-15,CUST_1830,Female,18,Clothing,3,49.8,149.4,Downtown,2025,3,Mar,15,5,Saturday,Under 25
+TXN_10601,2024-11-14,CUST_1786,Male,40,Clothing,3,47.76,143.28,Downtown,2024,11,Nov,14,3,Thursday,35-44
+TXN_10602,2024-10-28,CUST_1603,Male,64,Electronics,2,296.44,592.88,Uptown,2024,10,Oct,28,0,Monday,55-64
+TXN_10603,2024-12-09,CUST_1057,Female,26,Beauty,3,26.25,78.75,Suburb,2024,12,Dec,9,0,Monday,25-34
+TXN_10604,2024-01-11,CUST_1950,Male,79,Home & Kitchen,2,85.19,170.38,Uptown,2024,1,Jan,11,3,Thursday,65 and Over
+TXN_10605,2024-03-02,CUST_1345,Male,61,Clothing,1,48.43,48.43,Suburb,2024,3,Mar,2,5,Saturday,55-64
+TXN_10606,2024-08-13,CUST_1740,Female,67,Beauty,4,28.72,114.88,Mall Area,2024,8,Aug,13,1,Tuesday,65 and Over
+TXN_10607,2024-06-01,CUST_1473,Female,16,Clothing,3,49.56,148.68,Suburb,2024,6,Jun,1,5,Saturday,Under 25
+TXN_10608,2024-11-05,CUST_1116,Female,38,Clothing,5,44.44,222.2,Downtown,2024,11,Nov,5,1,Tuesday,35-44
+TXN_10609,2024-08-30,CUST_1829,Male,18,Home & Kitchen,3,100.88,302.64,Downtown,2024,8,Aug,30,4,Friday,Under 25
+TXN_10610,2025-05-07,CUST_1790,Female,33,Beauty,2,29.77,59.54,Downtown,2025,5,May,7,2,Wednesday,25-34
+TXN_10611,2024-12-31,CUST_1126,Male,40,Home & Kitchen,3,80.98,242.94,Mall Area,2024,12,Dec,31,1,Tuesday,35-44
+TXN_10612,2024-11-25,CUST_1392,Female,54,Electronics,1,321.99,321.99,Downtown,2024,11,Nov,25,0,Monday,45-54
+TXN_10614,2024-08-13,CUST_1640,Female,57,Home & Kitchen,1,85.86,85.86,Downtown,2024,8,Aug,13,1,Tuesday,55-64
+TXN_10615,2024-08-05,CUST_1057,Male,26,Clothing,5,51.97,259.85,Uptown,2024,8,Aug,5,0,Monday,25-34
+TXN_10616,2025-05-20,CUST_1633,Male,41,Clothing,1,45.31,45.31,Downtown,2025,5,May,20,1,Tuesday,35-44
+TXN_10617,2024-09-15,CUST_1512,Male,68,Beauty,2,28.88,57.76,Mall Area,2024,9,Sep,15,6,Sunday,65 and Over
+TXN_10619,2024-02-23,CUST_1801,Male,30,Home & Kitchen,3,89.84,269.52,Downtown,2024,2,Feb,23,4,Friday,25-34
+TXN_10620,2024-02-16,CUST_1095,Female,16,Clothing,3,53.96,161.88,Downtown,2024,2,Feb,16,4,Friday,Under 25
+TXN_10621,2025-06-04,CUST_1637,Male,74,Home & Kitchen,4,95.91,383.64,Uptown,2025,6,Jun,4,2,Wednesday,65 and Over
+TXN_10622,2024-04-08,CUST_1117,Female,68,Electronics,1,349.9,349.9,Uptown,2024,4,Apr,8,0,Monday,65 and Over
+TXN_10623,2024-01-20,CUST_1559,Male,44,Electronics,3,284.94,854.82,Downtown,2024,1,Jan,20,5,Saturday,35-44
+TXN_10624,2025-05-04,CUST_1600,Female,52,Beauty,1,25.34,25.34,Downtown,2025,5,May,4,6,Sunday,45-54
+TXN_10625,2025-02-22,CUST_1487,Female,42,Electronics,3,326.74,980.22,Uptown,2025,2,Feb,22,5,Saturday,35-44
+TXN_10626,2024-03-02,CUST_1236,Male,39,Clothing,5,46.16,230.8,Downtown,2024,3,Mar,2,5,Saturday,35-44
+TXN_10627,2024-05-24,CUST_1884,Male,24,Beauty,1,24.51,24.51,Downtown,2024,5,May,24,4,Friday,Under 25
+TXN_10628,2024-08-03,CUST_1896,Female,74,Clothing,4,40.52,162.08,Downtown,2024,8,Aug,3,5,Saturday,65 and Over
+TXN_10629,2024-01-03,CUST_1271,Male,56,Electronics,2,272.73,545.46,Downtown,2024,1,Jan,3,2,Wednesday,55-64
+TXN_10630,2024-06-08,CUST_1188,Female,54,Clothing,5,41.12,205.6,Downtown,2024,6,Jun,8,5,Saturday,45-54
+TXN_10631,2024-04-29,CUST_1998,Female,56,Clothing,5,47.21,236.05,Downtown,2024,4,Apr,29,0,Monday,55-64
+TXN_10632,2024-03-29,CUST_1703,Female,61,Clothing,3,43.09,129.27,Downtown,2024,3,Mar,29,4,Friday,55-64
+TXN_10633,2024-11-24,CUST_1446,Male,51,Beauty,5,27.96,139.8,Uptown,2024,11,Nov,24,6,Sunday,45-54
+TXN_10634,2024-12-22,CUST_1580,Female,36,Beauty,1,23.04,23.04,Downtown,2024,12,Dec,22,6,Sunday,35-44
+TXN_10635,2024-09-23,CUST_1789,Female,71,Clothing,5,41.22,206.1,Uptown,2024,9,Sep,23,0,Monday,65 and Over
+TXN_10636,2024-11-18,CUST_1860,Female,41,Home & Kitchen,1,83.13,83.13,Downtown,2024,11,Nov,18,0,Monday,35-44
+TXN_10637,2024-07-13,CUST_1246,Male,55,Electronics,3,293.52,880.56,Suburb,2024,7,Jul,13,5,Saturday,45-54
+TXN_10638,2024-11-27,CUST_1962,Female,48,Clothing,2,44.68,89.36,Downtown,2024,11,Nov,27,2,Wednesday,45-54
+TXN_10639,2024-06-18,CUST_1075,Female,46,Home & Kitchen,2,83.6,167.2,Uptown,2024,6,Jun,18,1,Tuesday,45-54
+TXN_10640,2025-06-04,CUST_1153,Female,26,Clothing,1,49.09,49.09,Downtown,2025,6,Jun,4,2,Wednesday,25-34
+TXN_10641,2025-04-07,CUST_1655,Male,54,Home & Kitchen,4,99.91,399.64,Uptown,2025,4,Apr,7,0,Monday,45-54
+TXN_10642,2024-02-09,CUST_1434,Female,24,Clothing,1,50.48,50.48,Downtown,2024,2,Feb,9,4,Friday,Under 25
+TXN_10643,2025-06-20,CUST_1996,Male,62,Beauty,1,28.83,28.83,Downtown,2025,6,Jun,20,4,Friday,55-64
+TXN_10644,2024-09-17,CUST_1085,Female,34,Clothing,2,50.53,101.06,Mall Area,2024,9,Sep,17,1,Tuesday,25-34
+TXN_10645,2025-01-29,CUST_1696,Female,53,Clothing,3,50.74,152.22,Suburb,2025,1,Jan,29,2,Wednesday,45-54
+TXN_10646,2024-08-13,CUST_1284,Female,74,Clothing,5,49.12,245.6,Downtown,2024,8,Aug,13,1,Tuesday,65 and Over
+TXN_10647,2024-05-03,CUST_1973,Female,79,Beauty,1,23.26,23.26,Mall Area,2024,5,May,3,4,Friday,65 and Over
+TXN_10648,2024-02-07,CUST_1219,Male,65,Clothing,3,48.75,146.25,Downtown,2024,2,Feb,7,2,Wednesday,55-64
+TXN_10649,2024-11-23,CUST_1068,Other,50,Home & Kitchen,3,78.94,236.82,Downtown,2024,11,Nov,23,5,Saturday,45-54
+TXN_10650,2024-09-07,CUST_1046,Male,38,Clothing,5,41.25,206.25,Mall Area,2024,9,Sep,7,5,Saturday,35-44
+TXN_10651,2024-06-24,CUST_1093,Female,41,Electronics,2,351.7,703.4,Downtown,2024,6,Jun,24,0,Monday,35-44
+TXN_10652,2025-03-29,CUST_1749,Female,16,Clothing,5,49.64,248.2,Uptown,2025,3,Mar,29,5,Saturday,Under 25
+TXN_10654,2024-11-11,CUST_1452,Male,71,Home & Kitchen,4,86.49,345.96,Uptown,2024,11,Nov,11,0,Monday,65 and Over
+TXN_10655,2024-04-23,CUST_1203,Female,43,Clothing,5,41.99,209.95,Suburb,2024,4,Apr,23,1,Tuesday,35-44
+TXN_10656,2024-02-09,CUST_1911,Female,29,Beauty,2,24.87,49.74,Mall Area,2024,2,Feb,9,4,Friday,25-34
+TXN_10657,2024-10-27,CUST_1217,Male,26,Clothing,4,42.35,169.4,Suburb,2024,10,Oct,27,6,Sunday,25-34
+TXN_10658,2024-08-11,CUST_1473,Female,42,Beauty,4,22.64,90.56,Downtown,2024,8,Aug,11,6,Sunday,35-44
+TXN_10659,2024-11-13,CUST_1431,Male,38,Home & Kitchen,4,78.7,314.8,Suburb,2024,11,Nov,13,2,Wednesday,35-44
+TXN_10660,2024-12-14,CUST_1340,Male,35,Electronics,3,350.88,1052.64,Downtown,2024,12,Dec,14,5,Saturday,25-34
+TXN_10661,2024-04-24,CUST_1550,Male,24,Clothing,1,52.21,52.21,Uptown,2024,4,Apr,24,2,Wednesday,Under 25
+TXN_10662,2024-11-18,CUST_1611,Male,32,Home & Kitchen,4,84.99,339.96,Uptown,2024,11,Nov,18,0,Monday,25-34
+TXN_10663,2024-02-09,CUST_1288,Female,28,Home & Kitchen,1,80.05,80.05,Suburb,2024,2,Feb,9,4,Friday,25-34
+TXN_10664,2024-02-09,CUST_1253,Male,48,Clothing,1,52.23,52.23,Uptown,2024,2,Feb,9,4,Friday,45-54
+TXN_10665,2024-10-15,CUST_1733,Male,72,Clothing,5,48.72,243.6,Downtown,2024,10,Oct,15,1,Tuesday,65 and Over
+TXN_10666,2024-09-18,CUST_1356,Male,36,Clothing,3,49.48,148.44,Suburb,2024,9,Sep,18,2,Wednesday,35-44
+TXN_10667,2024-08-03,CUST_1022,Female,50,Clothing,1,51.12,51.12,Downtown,2024,8,Aug,3,5,Saturday,45-54
+TXN_10668,2024-05-26,CUST_1761,Female,59,Home & Kitchen,4,85.68,342.72,Suburb,2024,5,May,26,6,Sunday,55-64
+TXN_10669,2024-12-01,CUST_1521,Male,50,Beauty,5,29.42,147.1,Downtown,2024,12,Dec,1,6,Sunday,45-54
+TXN_10670,2024-06-16,CUST_1757,Male,36,Clothing,1,46.6,46.6,Uptown,2024,6,Jun,16,6,Sunday,35-44
+TXN_10671,2024-04-01,CUST_1836,Female,75,Electronics,4,274.36,1097.44,Downtown,2024,4,Apr,1,0,Monday,65 and Over
+TXN_10672,2024-12-18,CUST_1099,Male,70,Clothing,1,46.09,46.09,Suburb,2024,12,Dec,18,2,Wednesday,65 and Over
+TXN_10673,2024-12-28,CUST_1801,Female,47,Electronics,2,293.72,587.44,Downtown,2024,12,Dec,28,5,Saturday,45-54
+TXN_10674,2024-12-10,CUST_1179,Male,59,Electronics,4,284.65,1138.6,Uptown,2024,12,Dec,10,1,Tuesday,55-64
+TXN_10676,2024-12-21,CUST_1905,Male,34,Electronics,3,279.7,839.1,Suburb,2024,12,Dec,21,5,Saturday,25-34
+TXN_10677,2024-07-09,CUST_1761,Female,32,Electronics,5,332.79,1663.95,Downtown,2024,7,Jul,9,1,Tuesday,25-34
+TXN_10679,2024-01-07,CUST_1441,Other,37,Electronics,2,357.18,714.36,Downtown,2024,1,Jan,7,6,Sunday,35-44
+TXN_10680,2024-05-12,CUST_1607,Male,30,Electronics,1,305.1,305.1,Uptown,2024,5,May,12,6,Sunday,25-34
+TXN_10681,2024-01-31,CUST_1768,Female,73,Clothing,2,48.29,96.58,Downtown,2024,1,Jan,31,2,Wednesday,65 and Over
+TXN_10682,2025-06-18,CUST_1324,Male,35,Electronics,5,285.9,1429.5,Uptown,2025,6,Jun,18,2,Wednesday,25-34
+TXN_10683,2025-03-01,CUST_1515,Male,26,Clothing,3,53.4,160.2,Downtown,2025,3,Mar,1,5,Saturday,25-34
+TXN_10684,2025-01-28,CUST_1015,Female,30,Electronics,4,329.55,1318.2,Downtown,2025,1,Jan,28,1,Tuesday,25-34
+TXN_10685,2024-12-28,CUST_1791,Male,28,Beauty,2,23.46,46.92,Suburb,2024,12,Dec,28,5,Saturday,25-34
+TXN_10686,2025-03-12,CUST_1335,Female,75,Home & Kitchen,3,91.67,275.01,Downtown,2025,3,Mar,12,2,Wednesday,65 and Over
+TXN_10687,2024-03-22,CUST_1758,Female,60,Beauty,2,28.62,57.24,Downtown,2024,3,Mar,22,4,Friday,55-64
+TXN_10688,2024-12-21,CUST_1257,Female,46,Clothing,3,51.92,155.76,Mall Area,2024,12,Dec,21,5,Saturday,45-54
+TXN_10689,2024-09-14,CUST_1496,Male,29,Home & Kitchen,1,101.22,101.22,Mall Area,2024,9,Sep,14,5,Saturday,25-34
+TXN_10690,2025-06-07,CUST_1987,Female,58,Beauty,1,25.18,25.18,Uptown,2025,6,Jun,7,5,Saturday,55-64
+TXN_10691,2024-10-21,CUST_1895,Male,31,Electronics,1,285.04,285.04,Downtown,2024,10,Oct,21,0,Monday,25-34
+TXN_10692,2024-08-11,CUST_1159,Female,55,Clothing,5,48.1,240.5,Downtown,2024,8,Aug,11,6,Sunday,45-54
+TXN_10693,2025-06-08,CUST_1474,Female,68,Home & Kitchen,4,83.85,335.4,Suburb,2025,6,Jun,8,6,Sunday,65 and Over
+TXN_10694,2024-02-15,CUST_1851,Female,58,Clothing,3,49.47,148.41,Downtown,2024,2,Feb,15,3,Thursday,55-64
+TXN_10695,2024-04-22,CUST_1663,Female,19,Electronics,3,356.89,1070.67,Mall Area,2024,4,Apr,22,0,Monday,Under 25
+TXN_10696,2024-08-20,CUST_1907,Female,41,Beauty,3,28.44,85.32,Downtown,2024,8,Aug,20,1,Tuesday,35-44
+TXN_10697,2024-01-17,CUST_1689,Male,57,Home & Kitchen,4,78.52,314.08,Mall Area,2024,1,Jan,17,2,Wednesday,55-64
+TXN_10698,2024-12-25,CUST_1674,Female,45,Electronics,1,298.31,298.31,Suburb,2024,12,Dec,25,2,Wednesday,35-44
+TXN_10699,2024-08-10,CUST_1379,Male,31,Clothing,2,53.36,106.72,Uptown,2024,8,Aug,10,5,Saturday,25-34
+TXN_10700,2025-03-23,CUST_1544,Female,68,Electronics,1,285.72,285.72,Downtown,2025,3,Mar,23,6,Sunday,65 and Over
+TXN_10701,2024-12-30,CUST_1928,Female,76,Beauty,4,24.61,98.44,Uptown,2024,12,Dec,30,0,Monday,65 and Over
+TXN_10702,2024-11-21,CUST_1956,Female,46,Clothing,2,44.12,88.24,Downtown,2024,11,Nov,21,3,Thursday,45-54
+TXN_10703,2025-04-11,CUST_1690,Male,54,Clothing,2,49.4,98.8,Suburb,2025,4,Apr,11,4,Friday,45-54
+TXN_10704,2025-02-17,CUST_1426,Female,27,Home & Kitchen,1,82.0,82.0,Uptown,2025,2,Feb,17,0,Monday,25-34
+TXN_10705,2025-03-30,CUST_1612,Male,49,Clothing,1,44.72,44.72,Downtown,2025,3,Mar,30,6,Sunday,45-54
+TXN_10706,2024-08-20,CUST_1267,Male,19,Beauty,5,22.64,113.2,Suburb,2024,8,Aug,20,1,Tuesday,Under 25
+TXN_10707,2024-08-11,CUST_1834,Male,43,Clothing,5,42.36,211.8,Suburb,2024,8,Aug,11,6,Sunday,35-44
+TXN_10709,2024-11-30,CUST_1416,Male,36,Beauty,2,24.82,49.64,Suburb,2024,11,Nov,30,5,Saturday,35-44
+TXN_10710,2024-08-09,CUST_1167,Female,59,Electronics,1,336.31,336.31,Downtown,2024,8,Aug,9,4,Friday,55-64
+TXN_10713,2024-07-14,CUST_1555,Female,53,Beauty,5,25.25,126.25,Suburb,2024,7,Jul,14,6,Sunday,45-54
+TXN_10714,2025-04-28,CUST_1284,Male,68,Home & Kitchen,5,76.53,382.65,Downtown,2025,4,Apr,28,0,Monday,65 and Over
+TXN_10715,2024-08-29,CUST_1396,Female,43,Home & Kitchen,2,95.7,191.4,Uptown,2024,8,Aug,29,3,Thursday,35-44
+TXN_10719,2025-06-07,CUST_1897,Female,60,Home & Kitchen,3,85.93,257.79,Downtown,2025,6,Jun,7,5,Saturday,55-64
+TXN_10720,2025-02-04,CUST_1252,Female,79,Electronics,1,308.12,308.12,Uptown,2025,2,Feb,4,1,Tuesday,65 and Over
+TXN_10721,2024-01-22,CUST_1498,Male,72,Home & Kitchen,3,99.52,298.56,Suburb,2024,1,Jan,22,0,Monday,65 and Over
+TXN_10722,2025-04-18,CUST_1753,Female,67,Clothing,4,53.75,215.0,Downtown,2025,4,Apr,18,4,Friday,65 and Over
+TXN_10724,2024-07-28,CUST_1726,Female,43,Home & Kitchen,3,79.11,237.33,Downtown,2024,7,Jul,28,6,Sunday,35-44
+TXN_10725,2024-11-01,CUST_1848,Male,22,Home & Kitchen,4,91.35,365.4,Downtown,2024,11,Nov,1,4,Friday,Under 25
+TXN_10726,2024-09-26,CUST_1089,Female,43,Clothing,2,49.09,98.18,Suburb,2024,9,Sep,26,3,Thursday,35-44
+TXN_10727,2024-10-11,CUST_1775,Male,65,Electronics,3,341.98,1025.94,Suburb,2024,10,Oct,11,4,Friday,55-64
+TXN_10728,2024-08-14,CUST_1604,Female,47,Clothing,5,44.0,220.0,Suburb,2024,8,Aug,14,2,Wednesday,45-54
+TXN_10729,2025-01-15,CUST_1921,Male,17,Clothing,2,46.81,93.62,Suburb,2025,1,Jan,15,2,Wednesday,Under 25
+TXN_10731,2024-01-07,CUST_1601,Female,49,Clothing,2,53.71,107.42,Suburb,2024,1,Jan,7,6,Sunday,45-54
+TXN_10732,2024-01-29,CUST_1417,Male,34,Clothing,1,48.0,48.0,Suburb,2024,1,Jan,29,0,Monday,25-34
+TXN_10733,2024-02-02,CUST_1114,Female,53,Beauty,5,26.29,131.45,Downtown,2024,2,Feb,2,4,Friday,45-54
+TXN_10735,2025-04-03,CUST_1902,Female,33,Electronics,4,307.63,1230.52,Downtown,2025,4,Apr,3,3,Thursday,25-34
+TXN_10736,2025-06-21,CUST_1195,Male,59,Home & Kitchen,2,90.61,181.22,Suburb,2025,6,Jun,21,5,Saturday,55-64
+TXN_10737,2025-04-26,CUST_1825,Male,57,Electronics,3,297.54,892.62,Uptown,2025,4,Apr,26,5,Saturday,55-64
+TXN_10738,2025-03-05,CUST_1500,Male,27,Clothing,3,48.45,145.35,Downtown,2025,3,Mar,5,2,Wednesday,25-34
+TXN_10739,2024-10-11,CUST_1625,Male,27,Clothing,5,49.29,246.45,Downtown,2024,10,Oct,11,4,Friday,25-34
+TXN_10740,2025-05-30,CUST_1492,Female,74,Home & Kitchen,3,101.0,303.0,Downtown,2025,5,May,30,4,Friday,65 and Over
+TXN_10741,2024-04-08,CUST_1074,Male,71,Electronics,3,280.09,840.27,Downtown,2024,4,Apr,8,0,Monday,65 and Over
+TXN_10742,2025-01-31,CUST_1412,Female,66,Clothing,5,46.97,234.85,Mall Area,2025,1,Jan,31,4,Friday,65 and Over
+TXN_10743,2025-05-03,CUST_1375,Male,67,Beauty,2,25.46,50.92,Suburb,2025,5,May,3,5,Saturday,65 and Over
+TXN_10745,2024-09-27,CUST_1728,Female,56,Beauty,2,22.56,45.12,Uptown,2024,9,Sep,27,4,Friday,55-64
+TXN_10747,2024-03-15,CUST_1760,Male,37,Home & Kitchen,3,76.83,230.49,Suburb,2024,3,Mar,15,4,Friday,35-44
+TXN_10748,2024-05-09,CUST_1675,Male,57,Electronics,3,328.84,986.52,Downtown,2024,5,May,9,3,Thursday,55-64
+TXN_10749,2024-03-24,CUST_1393,Male,42,Electronics,4,275.72,1102.88,Suburb,2024,3,Mar,24,6,Sunday,35-44
+TXN_10750,2024-01-22,CUST_1868,Male,23,Clothing,5,47.42,237.1,Downtown,2024,1,Jan,22,0,Monday,Under 25
+TXN_10751,2025-04-03,CUST_1456,Male,34,Clothing,2,40.96,81.92,Uptown,2025,4,Apr,3,3,Thursday,25-34
+TXN_10752,2025-06-22,CUST_1919,Male,70,Electronics,2,314.97,629.94,Suburb,2025,6,Jun,22,6,Sunday,65 and Over
+TXN_10753,2025-01-16,CUST_1191,Male,53,Electronics,2,283.36,566.72,Suburb,2025,1,Jan,16,3,Thursday,45-54
+TXN_10754,2025-03-15,CUST_1738,Female,65,Home & Kitchen,4,99.56,398.24,Downtown,2025,3,Mar,15,5,Saturday,55-64
+TXN_10755,2024-01-21,CUST_1688,Male,26,Home & Kitchen,5,101.67,508.35,Downtown,2024,1,Jan,21,6,Sunday,25-34
+TXN_10756,2024-10-29,CUST_1098,Female,69,Electronics,2,305.52,611.04,Downtown,2024,10,Oct,29,1,Tuesday,65 and Over
+TXN_10757,2024-03-24,CUST_1547,Male,25,Clothing,4,46.12,184.48,Mall Area,2024,3,Mar,24,6,Sunday,Under 25
+TXN_10758,2025-03-28,CUST_1977,Female,40,Clothing,3,44.68,134.04,Downtown,2025,3,Mar,28,4,Friday,35-44
+TXN_10759,2025-01-21,CUST_1998,Female,56,Electronics,1,317.14,317.14,Downtown,2025,1,Jan,21,1,Tuesday,55-64
+TXN_10762,2025-06-10,CUST_1662,Male,52,Home & Kitchen,1,86.09,86.09,Uptown,2025,6,Jun,10,1,Tuesday,45-54
+TXN_10764,2024-06-11,CUST_1735,Male,33,Clothing,4,46.7,186.8,Suburb,2024,6,Jun,11,1,Tuesday,25-34
+TXN_10766,2024-09-27,CUST_1779,Female,20,Clothing,4,49.25,197.0,Uptown,2024,9,Sep,27,4,Friday,Under 25
+TXN_10767,2025-05-06,CUST_1368,Female,60,Clothing,2,52.73,105.46,Downtown,2025,5,May,6,1,Tuesday,55-64
+TXN_10768,2024-07-26,CUST_1694,Male,56,Clothing,5,49.6,248.0,Suburb,2024,7,Jul,26,4,Friday,55-64
+TXN_10770,2024-02-29,CUST_1278,Female,73,Electronics,2,334.55,669.1,Suburb,2024,2,Feb,29,3,Thursday,65 and Over
+TXN_10771,2025-03-05,CUST_1216,Male,66,Clothing,5,50.53,252.65,Suburb,2025,3,Mar,5,2,Wednesday,65 and Over
+TXN_10772,2024-11-04,CUST_1866,Male,61,Home & Kitchen,4,78.13,312.52,Downtown,2024,11,Nov,4,0,Monday,55-64
+TXN_10774,2024-01-27,CUST_1797,Male,25,Clothing,3,51.62,154.86,Suburb,2024,1,Jan,27,5,Saturday,Under 25
+TXN_10775,2024-07-17,CUST_1272,Male,75,Clothing,2,49.96,99.92,Suburb,2024,7,Jul,17,2,Wednesday,65 and Over
+TXN_10777,2024-12-14,CUST_1061,Male,26,Electronics,5,326.11,1630.55,Uptown,2024,12,Dec,14,5,Saturday,25-34
+TXN_10778,2025-06-19,CUST_1595,Female,40,Home & Kitchen,4,81.95,327.8,Suburb,2025,6,Jun,19,3,Thursday,35-44
+TXN_10779,2025-01-12,CUST_1879,Female,26,Home & Kitchen,4,87.33,349.32,Uptown,2025,1,Jan,12,6,Sunday,25-34
+TXN_10780,2025-06-10,CUST_1728,Other,57,Clothing,1,51.39,51.39,Downtown,2025,6,Jun,10,1,Tuesday,55-64
+TXN_10781,2024-06-01,CUST_1341,Male,65,Beauty,1,29.83,29.83,Suburb,2024,6,Jun,1,5,Saturday,55-64
+TXN_10782,2024-07-24,CUST_1396,Female,51,Electronics,5,313.26,1566.3,Downtown,2024,7,Jul,24,2,Wednesday,45-54
+TXN_10783,2025-03-30,CUST_1698,Female,60,Clothing,4,42.13,168.52,Downtown,2025,3,Mar,30,6,Sunday,55-64
+TXN_10784,2024-09-29,CUST_1018,Female,67,Beauty,1,24.66,24.66,Uptown,2024,9,Sep,29,6,Sunday,65 and Over
+TXN_10785,2024-08-23,CUST_1176,Male,27,Electronics,1,295.39,295.39,Suburb,2024,8,Aug,23,4,Friday,25-34
+TXN_10786,2025-06-04,CUST_1611,Female,68,Clothing,5,50.41,252.05,Suburb,2025,6,Jun,4,2,Wednesday,65 and Over
+TXN_10787,2025-05-15,CUST_1395,Male,71,Clothing,1,48.84,48.84,Suburb,2025,5,May,15,3,Thursday,65 and Over
+TXN_10788,2024-04-26,CUST_1444,Male,18,Clothing,3,46.99,140.97,Suburb,2024,4,Apr,26,4,Friday,Under 25
+TXN_10789,2025-01-20,CUST_1232,Female,63,Home & Kitchen,3,94.55,283.65,Downtown,2025,1,Jan,20,0,Monday,55-64
+TXN_10790,2024-12-09,CUST_1914,Female,21,Electronics,1,287.72,287.72,Suburb,2024,12,Dec,9,0,Monday,Under 25
+TXN_10791,2025-01-29,CUST_1075,Male,25,Beauty,2,28.74,57.48,Suburb,2025,1,Jan,29,2,Wednesday,Under 25
+TXN_10792,2024-03-04,CUST_1264,Female,68,Clothing,5,43.38,216.9,Uptown,2024,3,Mar,4,0,Monday,65 and Over
+TXN_10794,2024-09-30,CUST_1795,Female,37,Clothing,1,50.44,50.44,Downtown,2024,9,Sep,30,0,Monday,35-44
+TXN_10796,2024-12-03,CUST_1734,Male,71,Home & Kitchen,1,82.85,82.85,Uptown,2024,12,Dec,3,1,Tuesday,65 and Over
+TXN_10798,2025-05-09,CUST_1563,Female,39,Clothing,1,44.02,44.02,Uptown,2025,5,May,9,4,Friday,35-44
+TXN_10799,2024-06-14,CUST_1850,Male,68,Clothing,4,52.75,211.0,Mall Area,2024,6,Jun,14,4,Friday,65 and Over
+TXN_10800,2024-01-11,CUST_1505,Female,43,Beauty,3,26.18,78.54,Mall Area,2024,1,Jan,11,3,Thursday,35-44
+TXN_10801,2024-10-27,CUST_1366,Female,50,Clothing,2,47.73,95.46,Uptown,2024,10,Oct,27,6,Sunday,45-54
+TXN_10802,2024-04-11,CUST_1143,Female,28,Home & Kitchen,2,85.15,170.3,Uptown,2024,4,Apr,11,3,Thursday,25-34
+TXN_10803,2025-02-28,CUST_1884,Other,49,Clothing,4,44.26,177.04,Downtown,2025,2,Feb,28,4,Friday,45-54
+TXN_10804,2025-01-26,CUST_1068,Female,44,Clothing,2,45.24,90.48,Uptown,2025,1,Jan,26,6,Sunday,35-44
+TXN_10805,2024-08-01,CUST_1098,Female,31,Beauty,5,24.9,124.5,Suburb,2024,8,Aug,1,3,Thursday,25-34
+TXN_10806,2024-03-28,CUST_1395,Female,44,Beauty,2,25.77,51.54,Mall Area,2024,3,Mar,28,3,Thursday,35-44
+TXN_10807,2025-02-04,CUST_1024,Female,59,Home & Kitchen,2,76.91,153.82,Downtown,2025,2,Feb,4,1,Tuesday,55-64
+TXN_10808,2024-02-15,CUST_1947,Male,65,Home & Kitchen,3,81.22,243.66,Suburb,2024,2,Feb,15,3,Thursday,55-64
+TXN_10809,2025-04-07,CUST_1890,Female,61,Clothing,3,45.11,135.33,Suburb,2025,4,Apr,7,0,Monday,55-64
+TXN_10810,2024-11-05,CUST_1468,Male,67,Electronics,5,315.83,1579.15,Suburb,2024,11,Nov,5,1,Tuesday,65 and Over
+TXN_10811,2024-03-26,CUST_1483,Female,78,Electronics,2,302.07,604.14,Downtown,2024,3,Mar,26,1,Tuesday,65 and Over
+TXN_10812,2024-04-01,CUST_1564,Female,52,Beauty,2,22.67,45.34,Suburb,2024,4,Apr,1,0,Monday,45-54
+TXN_10813,2024-08-29,CUST_1150,Female,78,Home & Kitchen,3,88.83,266.49,Uptown,2024,8,Aug,29,3,Thursday,65 and Over
+TXN_10814,2024-01-02,CUST_1143,Female,21,Electronics,4,338.79,1355.16,Suburb,2024,1,Jan,2,1,Tuesday,Under 25
+TXN_10815,2024-08-12,CUST_1568,Female,36,Electronics,4,300.51,1202.04,Downtown,2024,8,Aug,12,0,Monday,35-44
+TXN_10816,2024-04-25,CUST_1038,Male,55,Electronics,1,319.69,319.69,Uptown,2024,4,Apr,25,3,Thursday,45-54
+TXN_10817,2024-04-12,CUST_1108,Female,24,Home & Kitchen,3,83.69,251.07,Downtown,2024,4,Apr,12,4,Friday,Under 25
+TXN_10818,2024-07-12,CUST_1692,Male,71,Clothing,3,47.55,142.65,Downtown,2024,7,Jul,12,4,Friday,65 and Over
+TXN_10819,2024-06-14,CUST_1041,Male,21,Clothing,3,49.5,148.5,Suburb,2024,6,Jun,14,4,Friday,Under 25
+TXN_10820,2024-03-30,CUST_1185,Male,64,Clothing,1,41.68,41.68,Uptown,2024,3,Mar,30,5,Saturday,55-64
+TXN_10821,2024-05-01,CUST_1934,Female,66,Home & Kitchen,2,92.32,184.64,Suburb,2024,5,May,1,2,Wednesday,65 and Over
+TXN_10824,2025-03-03,CUST_1633,Male,67,Electronics,4,291.31,1165.24,Suburb,2025,3,Mar,3,0,Monday,65 and Over
+TXN_10825,2024-10-31,CUST_1132,Female,74,Clothing,5,44.57,222.85,Downtown,2024,10,Oct,31,3,Thursday,65 and Over
+TXN_10826,2024-11-12,CUST_1162,Male,48,Beauty,2,27.77,55.54,Mall Area,2024,11,Nov,12,1,Tuesday,45-54
+TXN_10827,2024-01-09,CUST_1214,Male,18,Home & Kitchen,4,87.13,348.52,Uptown,2024,1,Jan,9,1,Tuesday,Under 25
+TXN_10828,2024-03-13,CUST_1732,Female,31,Electronics,1,318.08,318.08,Suburb,2024,3,Mar,13,2,Wednesday,25-34
+TXN_10829,2024-12-24,CUST_1234,Male,18,Electronics,5,322.51,1612.55,Suburb,2024,12,Dec,24,1,Tuesday,Under 25
+TXN_10831,2025-02-19,CUST_1657,Male,18,Clothing,1,51.03,51.03,Suburb,2025,2,Feb,19,2,Wednesday,Under 25
+TXN_10832,2025-01-04,CUST_1750,Male,15,Home & Kitchen,2,84.37,168.74,Downtown,2025,1,Jan,4,5,Saturday,Under 25
+TXN_10833,2024-09-20,CUST_1587,Female,64,Electronics,1,341.84,341.84,Downtown,2024,9,Sep,20,4,Friday,55-64
+TXN_10834,2024-11-13,CUST_1008,Male,75,Clothing,3,45.26,135.78,Suburb,2024,11,Nov,13,2,Wednesday,65 and Over
+TXN_10836,2024-11-13,CUST_1953,Female,22,Electronics,2,277.44,554.88,Downtown,2024,11,Nov,13,2,Wednesday,Under 25
+TXN_10838,2024-09-07,CUST_1912,Other,50,Clothing,4,53.9,215.6,Suburb,2024,9,Sep,7,5,Saturday,45-54
+TXN_10839,2025-01-17,CUST_1252,Male,64,Clothing,3,41.33,123.99,Uptown,2025,1,Jan,17,4,Friday,55-64
+TXN_10840,2024-01-07,CUST_1229,Female,57,Beauty,5,26.22,131.1,Downtown,2024,1,Jan,7,6,Sunday,55-64
+TXN_10841,2025-04-03,CUST_1518,Other,41,Clothing,5,52.92,264.6,Downtown,2025,4,Apr,3,3,Thursday,35-44
+TXN_10842,2024-03-24,CUST_1173,Male,46,Electronics,2,359.51,719.02,Suburb,2024,3,Mar,24,6,Sunday,45-54
+TXN_10843,2024-07-26,CUST_1652,Female,32,Home & Kitchen,2,92.0,184.0,Suburb,2024,7,Jul,26,4,Friday,25-34
+TXN_10844,2025-01-24,CUST_1167,Male,42,Beauty,2,25.91,51.82,Downtown,2025,1,Jan,24,4,Friday,35-44
+TXN_10846,2024-01-22,CUST_1392,Male,30,Electronics,3,344.18,1032.54,Suburb,2024,1,Jan,22,0,Monday,25-34
+TXN_10847,2025-02-13,CUST_1945,Female,61,Electronics,3,344.94,1034.82,Suburb,2025,2,Feb,13,3,Thursday,55-64
+TXN_10848,2025-05-29,CUST_1794,Female,73,Electronics,1,310.68,310.68,Mall Area,2025,5,May,29,3,Thursday,65 and Over
+TXN_10849,2024-05-06,CUST_1633,Female,45,Electronics,3,327.37,982.11,Suburb,2024,5,May,6,0,Monday,35-44
+TXN_10850,2024-01-14,CUST_1193,Male,18,Clothing,5,43.53,217.65,Downtown,2024,1,Jan,14,6,Sunday,Under 25
+TXN_10854,2025-06-20,CUST_1421,Female,62,Clothing,3,51.54,154.62,Mall Area,2025,6,Jun,20,4,Friday,55-64
+TXN_10856,2024-08-30,CUST_1647,Female,62,Beauty,4,26.6,106.4,Downtown,2024,8,Aug,30,4,Friday,55-64
+TXN_10857,2024-05-01,CUST_1495,Female,53,Clothing,3,40.6,121.8,Downtown,2024,5,May,1,2,Wednesday,45-54
+TXN_10858,2024-05-26,CUST_1364,Male,18,Beauty,4,25.72,102.88,Downtown,2024,5,May,26,6,Sunday,Under 25
+TXN_10859,2024-12-21,CUST_1832,Female,44,Home & Kitchen,3,81.21,243.63,Downtown,2024,12,Dec,21,5,Saturday,35-44
+TXN_10860,2024-11-04,CUST_1341,Male,44,Clothing,3,42.86,128.58,Suburb,2024,11,Nov,4,0,Monday,35-44
+TXN_10861,2024-10-14,CUST_1499,Male,36,Clothing,4,44.53,178.12,Suburb,2024,10,Oct,14,0,Monday,35-44
+TXN_10862,2024-11-02,CUST_1656,Male,26,Home & Kitchen,2,89.32,178.64,Mall Area,2024,11,Nov,2,5,Saturday,25-34
+TXN_10863,2024-12-17,CUST_1510,Female,50,Beauty,5,29.57,147.85,Downtown,2024,12,Dec,17,1,Tuesday,45-54
+TXN_10864,2024-11-07,CUST_1326,Male,32,Clothing,2,44.89,89.78,Suburb,2024,11,Nov,7,3,Thursday,25-34
+TXN_10865,2024-02-28,CUST_1216,Female,67,Home & Kitchen,3,85.13,255.39,Uptown,2024,2,Feb,28,2,Wednesday,65 and Over
+TXN_10866,2024-02-04,CUST_1300,Female,15,Electronics,5,302.72,1513.6,Suburb,2024,2,Feb,4,6,Sunday,Under 25
+TXN_10867,2025-03-20,CUST_1131,Male,72,Home & Kitchen,5,98.73,493.65,Downtown,2025,3,Mar,20,3,Thursday,65 and Over
+TXN_10868,2024-04-02,CUST_1803,Female,20,Electronics,5,280.04,1400.2,Downtown,2024,4,Apr,2,1,Tuesday,Under 25
+TXN_10869,2024-07-25,CUST_1069,Female,58,Clothing,1,46.28,46.28,Downtown,2024,7,Jul,25,3,Thursday,55-64
+TXN_10871,2024-11-27,CUST_1414,Male,33,Clothing,1,40.76,40.76,Mall Area,2024,11,Nov,27,2,Wednesday,25-34
+TXN_10872,2024-06-07,CUST_1786,Female,32,Clothing,5,42.45,212.25,Mall Area,2024,6,Jun,7,4,Friday,25-34
+TXN_10874,2025-02-07,CUST_1875,Female,56,Home & Kitchen,3,79.32,237.96,Downtown,2025,2,Feb,7,4,Friday,55-64
+TXN_10875,2025-05-30,CUST_1181,Male,47,Home & Kitchen,3,97.9,293.7,Mall Area,2025,5,May,30,4,Friday,45-54
+TXN_10876,2024-12-29,CUST_1166,Male,26,Beauty,4,26.27,105.08,Mall Area,2024,12,Dec,29,6,Sunday,25-34
+TXN_10877,2025-01-16,CUST_1090,Male,41,Clothing,3,40.58,121.74,Downtown,2025,1,Jan,16,3,Thursday,35-44
+TXN_10878,2025-06-15,CUST_1713,Male,53,Home & Kitchen,3,98.11,294.33,Downtown,2025,6,Jun,15,6,Sunday,45-54
+TXN_10879,2024-05-31,CUST_1857,Female,23,Clothing,1,41.96,41.96,Suburb,2024,5,May,31,4,Friday,Under 25
+TXN_10880,2025-02-23,CUST_1530,Male,35,Clothing,4,50.32,201.28,Downtown,2025,2,Feb,23,6,Sunday,25-34
+TXN_10881,2024-09-06,CUST_1038,Female,43,Beauty,4,24.05,96.2,Downtown,2024,9,Sep,6,4,Friday,35-44
+TXN_10882,2024-04-26,CUST_1125,Female,47,Clothing,1,51.26,51.26,Mall Area,2024,4,Apr,26,4,Friday,45-54
+TXN_10883,2025-05-26,CUST_1450,Female,76,Electronics,4,331.79,1327.16,Mall Area,2025,5,May,26,0,Monday,65 and Over
+TXN_10884,2024-11-30,CUST_1172,Female,29,Electronics,1,338.02,338.02,Downtown,2024,11,Nov,30,5,Saturday,25-34
+TXN_10885,2025-02-21,CUST_1652,Male,16,Electronics,3,280.31,840.93,Suburb,2025,2,Feb,21,4,Friday,Under 25
+TXN_10886,2024-10-21,CUST_1753,Male,66,Home & Kitchen,1,97.16,97.16,Uptown,2024,10,Oct,21,0,Monday,65 and Over
+TXN_10887,2025-01-05,CUST_1219,Female,58,Clothing,1,43.4,43.4,Suburb,2025,1,Jan,5,6,Sunday,55-64
+TXN_10888,2024-07-04,CUST_1637,Male,68,Beauty,4,29.9,119.6,Downtown,2024,7,Jul,4,3,Thursday,65 and Over
+TXN_10889,2024-09-02,CUST_1057,Female,32,Clothing,1,44.25,44.25,Uptown,2024,9,Sep,2,0,Monday,25-34
+TXN_10890,2024-09-24,CUST_1659,Male,17,Clothing,2,42.8,85.6,Uptown,2024,9,Sep,24,1,Tuesday,Under 25
+TXN_10891,2024-08-24,CUST_1475,Female,21,Clothing,5,50.94,254.7,Mall Area,2024,8,Aug,24,5,Saturday,Under 25
+TXN_10892,2025-06-13,CUST_1455,Female,57,Beauty,1,22.7,22.7,Downtown,2025,6,Jun,13,4,Friday,55-64
+TXN_10893,2024-01-21,CUST_1828,Female,52,Beauty,5,24.11,120.55,Downtown,2024,1,Jan,21,6,Sunday,45-54
+TXN_10894,2025-06-03,CUST_1894,Female,51,Home & Kitchen,1,96.52,96.52,Mall Area,2025,6,Jun,3,1,Tuesday,45-54
+TXN_10895,2024-04-09,CUST_1360,Female,72,Beauty,4,27.29,109.16,Downtown,2024,4,Apr,9,1,Tuesday,65 and Over
+TXN_10896,2025-04-22,CUST_1934,Female,47,Clothing,1,53.38,53.38,Uptown,2025,4,Apr,22,1,Tuesday,45-54
+TXN_10897,2024-10-24,CUST_1000,Female,73,Beauty,2,28.53,57.06,Downtown,2024,10,Oct,24,3,Thursday,65 and Over
+TXN_10898,2025-06-09,CUST_1386,Male,25,Home & Kitchen,1,81.26,81.26,Downtown,2025,6,Jun,9,0,Monday,Under 25
+TXN_10899,2024-11-29,CUST_1972,Male,36,Beauty,3,26.62,79.86,Suburb,2024,11,Nov,29,4,Friday,35-44
+TXN_10900,2024-01-02,CUST_1347,Male,58,Electronics,1,324.69,324.69,Downtown,2024,1,Jan,2,1,Tuesday,55-64
+TXN_10901,2025-01-09,CUST_1189,Other,20,Clothing,3,44.08,132.24,Mall Area,2025,1,Jan,9,3,Thursday,Under 25
+TXN_10902,2024-10-19,CUST_1504,Male,56,Beauty,5,27.7,138.5,Downtown,2024,10,Oct,19,5,Saturday,55-64
+TXN_10903,2024-11-13,CUST_1190,Female,39,Beauty,5,27.66,138.3,Uptown,2024,11,Nov,13,2,Wednesday,35-44
+TXN_10904,2025-05-16,CUST_1507,Female,71,Electronics,4,293.62,1174.48,Uptown,2025,5,May,16,4,Friday,65 and Over
+TXN_10905,2025-01-15,CUST_1368,Female,69,Home & Kitchen,1,96.23,96.23,Downtown,2025,1,Jan,15,2,Wednesday,65 and Over
+TXN_10906,2024-01-14,CUST_1408,Female,30,Home & Kitchen,2,92.1,184.2,Uptown,2024,1,Jan,14,6,Sunday,25-34
+TXN_10907,2025-05-18,CUST_1823,Male,28,Electronics,3,333.18,999.54,Downtown,2025,5,May,18,6,Sunday,25-34
+TXN_10908,2024-08-18,CUST_1928,Female,53,Home & Kitchen,1,94.05,94.05,Uptown,2024,8,Aug,18,6,Sunday,45-54
+TXN_10909,2024-03-24,CUST_1933,Female,42,Electronics,3,311.28,933.84,Suburb,2024,3,Mar,24,6,Sunday,35-44
+TXN_10910,2024-05-09,CUST_1116,Male,65,Electronics,4,331.18,1324.72,Downtown,2024,5,May,9,3,Thursday,55-64
+TXN_10911,2024-05-24,CUST_1133,Male,63,Electronics,4,326.24,1304.96,Suburb,2024,5,May,24,4,Friday,55-64
+TXN_10913,2024-03-06,CUST_1555,Female,72,Home & Kitchen,5,86.04,430.2,Mall Area,2024,3,Mar,6,2,Wednesday,65 and Over
+TXN_10914,2024-06-11,CUST_1684,Male,59,Electronics,4,274.26,1097.04,Downtown,2024,6,Jun,11,1,Tuesday,55-64
+TXN_10915,2024-08-16,CUST_1671,Female,36,Clothing,1,43.89,43.89,Suburb,2024,8,Aug,16,4,Friday,35-44
+TXN_10917,2025-03-24,CUST_1828,Male,56,Clothing,3,47.68,143.04,Uptown,2025,3,Mar,24,0,Monday,55-64
+TXN_10918,2025-02-27,CUST_1814,Other,67,Electronics,4,284.54,1138.16,Downtown,2025,2,Feb,27,3,Thursday,65 and Over
+TXN_10919,2025-04-04,CUST_1148,Female,73,Beauty,1,28.21,28.21,Suburb,2025,4,Apr,4,4,Friday,65 and Over
+TXN_10920,2024-10-27,CUST_1079,Female,53,Electronics,3,311.25,933.75,Downtown,2024,10,Oct,27,6,Sunday,45-54
+TXN_10921,2024-10-29,CUST_1885,Female,29,Home & Kitchen,2,99.82,199.64,Suburb,2024,10,Oct,29,1,Tuesday,25-34
+TXN_10922,2024-10-13,CUST_1212,Male,43,Home & Kitchen,5,96.15,480.75,Uptown,2024,10,Oct,13,6,Sunday,35-44
+TXN_10923,2025-01-29,CUST_1202,Male,17,Electronics,1,323.88,323.88,Uptown,2025,1,Jan,29,2,Wednesday,Under 25
+TXN_10924,2024-01-10,CUST_1763,Male,24,Home & Kitchen,1,93.94,93.94,Uptown,2024,1,Jan,10,2,Wednesday,Under 25
+TXN_10925,2024-09-26,CUST_1228,Male,43,Electronics,1,280.16,280.16,Suburb,2024,9,Sep,26,3,Thursday,35-44
+TXN_10926,2024-12-26,CUST_1675,Male,49,Electronics,1,279.11,279.11,Uptown,2024,12,Dec,26,3,Thursday,45-54
+TXN_10928,2024-05-12,CUST_1658,Female,26,Clothing,1,45.47,45.47,Mall Area,2024,5,May,12,6,Sunday,25-34
+TXN_10930,2025-05-27,CUST_1440,Female,33,Beauty,3,24.33,72.99,Suburb,2025,5,May,27,1,Tuesday,25-34
+TXN_10931,2024-11-08,CUST_1401,Female,22,Clothing,1,40.79,40.79,Downtown,2024,11,Nov,8,4,Friday,Under 25
+TXN_10932,2024-10-10,CUST_1046,Male,22,Beauty,2,25.44,50.88,Suburb,2024,10,Oct,10,3,Thursday,Under 25
+TXN_10933,2024-04-30,CUST_1232,Male,61,Electronics,2,333.22,666.44,Downtown,2024,4,Apr,30,1,Tuesday,55-64
+TXN_10934,2024-04-16,CUST_1304,Female,18,Beauty,1,29.88,29.88,Uptown,2024,4,Apr,16,1,Tuesday,Under 25
+TXN_10936,2024-06-13,CUST_1142,Male,59,Electronics,2,307.53,615.06,Mall Area,2024,6,Jun,13,3,Thursday,55-64
+TXN_10937,2024-10-31,CUST_1414,Female,22,Electronics,5,314.08,1570.4,Downtown,2024,10,Oct,31,3,Thursday,Under 25
+TXN_10938,2025-05-11,CUST_1512,Male,30,Electronics,3,308.91,926.73,Downtown,2025,5,May,11,6,Sunday,25-34
+TXN_10939,2024-06-04,CUST_1372,Female,23,Clothing,2,53.02,106.04,Uptown,2024,6,Jun,4,1,Tuesday,Under 25
+TXN_10940,2025-01-01,CUST_1565,Female,74,Home & Kitchen,3,79.35,238.05,Downtown,2025,1,Jan,1,2,Wednesday,65 and Over
+TXN_10942,2024-11-29,CUST_1258,Other,55,Beauty,3,25.18,75.54,Uptown,2024,11,Nov,29,4,Friday,45-54
+TXN_10943,2025-05-25,CUST_1655,Female,36,Beauty,5,27.83,139.15,Suburb,2025,5,May,25,6,Sunday,35-44
+TXN_10944,2024-10-19,CUST_1470,Female,38,Home & Kitchen,1,91.32,91.32,Downtown,2024,10,Oct,19,5,Saturday,35-44
+TXN_10946,2024-10-08,CUST_1970,Female,15,Clothing,1,50.45,50.45,Downtown,2024,10,Oct,8,1,Tuesday,Under 25
+TXN_10947,2024-01-01,CUST_1011,Female,24,Home & Kitchen,1,97.53,97.53,Uptown,2024,1,Jan,1,0,Monday,Under 25
+TXN_10948,2024-04-28,CUST_1329,Male,70,Beauty,3,29.48,88.44,Downtown,2024,4,Apr,28,6,Sunday,65 and Over
+TXN_10949,2024-02-04,CUST_1735,Male,64,Clothing,4,52.08,208.32,Suburb,2024,2,Feb,4,6,Sunday,55-64
+TXN_10950,2024-07-16,CUST_1783,Female,26,Electronics,4,316.31,1265.24,Downtown,2024,7,Jul,16,1,Tuesday,25-34
+TXN_10951,2025-04-29,CUST_1967,Male,74,Clothing,3,49.41,148.23,Uptown,2025,4,Apr,29,1,Tuesday,65 and Over
+TXN_10952,2024-02-28,CUST_1357,Male,40,Clothing,3,50.2,150.6,Downtown,2024,2,Feb,28,2,Wednesday,35-44
+TXN_10953,2024-06-09,CUST_1971,Other,55,Beauty,3,22.84,68.52,Uptown,2024,6,Jun,9,6,Sunday,45-54
+TXN_10954,2024-07-24,CUST_1407,Female,50,Electronics,2,333.49,666.98,Suburb,2024,7,Jul,24,2,Wednesday,45-54
+TXN_10955,2024-01-12,CUST_1667,Female,37,Clothing,4,51.23,204.92,Downtown,2024,1,Jan,12,4,Friday,35-44
+TXN_10956,2025-05-04,CUST_1372,Male,57,Clothing,4,46.46,185.84,Uptown,2025,5,May,4,6,Sunday,55-64
+TXN_10957,2024-10-02,CUST_1007,Male,20,Clothing,4,48.94,195.76,Suburb,2024,10,Oct,2,2,Wednesday,Under 25
+TXN_10958,2024-08-29,CUST_1121,Male,57,Beauty,5,28.52,142.6,Downtown,2024,8,Aug,29,3,Thursday,55-64
+TXN_10959,2024-08-03,CUST_1347,Male,39,Home & Kitchen,2,86.16,172.32,Downtown,2024,8,Aug,3,5,Saturday,35-44
+TXN_10960,2024-09-07,CUST_1675,Male,32,Clothing,1,41.88,41.88,Suburb,2024,9,Sep,7,5,Saturday,25-34
+TXN_10961,2024-05-05,CUST_1089,Male,76,Home & Kitchen,4,98.78,395.12,Downtown,2024,5,May,5,6,Sunday,65 and Over
+TXN_10962,2024-08-04,CUST_1647,Female,27,Electronics,4,310.6,1242.4,Downtown,2024,8,Aug,4,6,Sunday,25-34
+TXN_10963,2024-11-01,CUST_1697,Female,57,Electronics,4,343.29,1373.16,Downtown,2024,11,Nov,1,4,Friday,55-64
+TXN_10964,2024-07-03,CUST_1315,Male,42,Clothing,2,50.92,101.84,Suburb,2024,7,Jul,3,2,Wednesday,35-44
+TXN_10965,2024-02-08,CUST_1177,Male,32,Electronics,2,284.23,568.46,Suburb,2024,2,Feb,8,3,Thursday,25-34
+TXN_10966,2024-08-10,CUST_1539,Female,73,Electronics,4,286.95,1147.8,Downtown,2024,8,Aug,10,5,Saturday,65 and Over
+TXN_10967,2024-07-02,CUST_1731,Male,74,Electronics,3,353.75,1061.25,Mall Area,2024,7,Jul,2,1,Tuesday,65 and Over
+TXN_10968,2025-05-09,CUST_1868,Female,77,Home & Kitchen,5,87.54,437.7,Uptown,2025,5,May,9,4,Friday,65 and Over
+TXN_10969,2025-03-02,CUST_1040,Male,71,Electronics,4,293.9,1175.6,Downtown,2025,3,Mar,2,6,Sunday,65 and Over
+TXN_10970,2024-06-26,CUST_1739,Male,65,Beauty,1,28.52,28.52,Downtown,2024,6,Jun,26,2,Wednesday,55-64
+TXN_10971,2025-03-03,CUST_1703,Male,70,Electronics,3,273.76,821.28,Mall Area,2025,3,Mar,3,0,Monday,65 and Over
+TXN_10972,2024-10-20,CUST_1922,Male,41,Home & Kitchen,5,90.84,454.2,Suburb,2024,10,Oct,20,6,Sunday,35-44
+TXN_10973,2024-05-30,CUST_1501,Female,46,Beauty,4,27.33,109.32,Downtown,2024,5,May,30,3,Thursday,45-54
+TXN_10974,2025-01-18,CUST_1958,Female,23,Electronics,3,292.55,877.65,Suburb,2025,1,Jan,18,5,Saturday,Under 25
+TXN_10975,2024-11-03,CUST_1144,Female,60,Beauty,1,25.71,25.71,Uptown,2024,11,Nov,3,6,Sunday,55-64
+TXN_10976,2024-12-01,CUST_1200,Male,40,Clothing,1,53.47,53.47,Downtown,2024,12,Dec,1,6,Sunday,35-44
+TXN_10978,2024-01-08,CUST_1723,Female,20,Clothing,2,49.81,99.62,Uptown,2024,1,Jan,8,0,Monday,Under 25
+TXN_10979,2024-12-06,CUST_1460,Female,38,Beauty,2,24.37,48.74,Suburb,2024,12,Dec,6,4,Friday,35-44
+TXN_10980,2024-05-08,CUST_1731,Male,62,Beauty,5,27.67,138.35,Uptown,2024,5,May,8,2,Wednesday,55-64
+TXN_10981,2024-12-17,CUST_1751,Male,59,Clothing,1,43.91,43.91,Downtown,2024,12,Dec,17,1,Tuesday,55-64
+TXN_10982,2024-12-23,CUST_1924,Female,27,Electronics,3,341.63,1024.89,Suburb,2024,12,Dec,23,0,Monday,25-34
+TXN_10983,2025-05-31,CUST_1908,Female,39,Home & Kitchen,5,96.73,483.65,Suburb,2025,5,May,31,5,Saturday,35-44
+TXN_10984,2025-05-09,CUST_1557,Male,34,Clothing,4,53.17,212.68,Suburb,2025,5,May,9,4,Friday,25-34
+TXN_10986,2024-06-23,CUST_1252,Female,61,Electronics,5,285.32,1426.6,Downtown,2024,6,Jun,23,6,Sunday,55-64
+TXN_10987,2024-07-11,CUST_1389,Female,77,Clothing,4,46.17,184.68,Downtown,2024,7,Jul,11,3,Thursday,65 and Over
+TXN_10988,2024-11-06,CUST_1593,Male,69,Home & Kitchen,4,78.11,312.44,Downtown,2024,11,Nov,6,2,Wednesday,65 and Over
+TXN_10989,2024-04-28,CUST_1882,Female,33,Clothing,2,51.09,102.18,Downtown,2024,4,Apr,28,6,Sunday,25-34
+TXN_10990,2024-08-05,CUST_1255,Female,49,Clothing,3,49.06,147.18,Uptown,2024,8,Aug,5,0,Monday,45-54
+TXN_10991,2025-03-02,CUST_1708,Female,67,Beauty,4,27.31,109.24,Downtown,2025,3,Mar,2,6,Sunday,65 and Over
+TXN_10992,2025-02-17,CUST_1814,Female,40,Home & Kitchen,4,93.23,372.92,Suburb,2025,2,Feb,17,0,Monday,35-44
+TXN_10993,2024-04-23,CUST_1920,Male,28,Clothing,2,44.8,89.6,Downtown,2024,4,Apr,23,1,Tuesday,25-34
+TXN_10994,2024-05-24,CUST_1449,Female,59,Clothing,5,48.02,240.1,Downtown,2024,5,May,24,4,Friday,55-64
+TXN_10995,2025-06-21,CUST_1009,Male,58,Home & Kitchen,1,100.3,100.3,Downtown,2025,6,Jun,21,5,Saturday,55-64
+TXN_10996,2024-10-29,CUST_1823,Female,79,Beauty,5,24.14,120.7,Downtown,2024,10,Oct,29,1,Tuesday,65 and Over
+TXN_10997,2024-12-10,CUST_1797,Female,65,Electronics,4,294.93,1179.72,Suburb,2024,12,Dec,10,1,Tuesday,55-64
+TXN_10998,2024-01-01,CUST_1241,Male,57,Electronics,5,301.37,1506.85,Downtown,2024,1,Jan,1,0,Monday,55-64
+TXN_10999,2024-05-26,CUST_1250,Female,37,Clothing,4,44.09,176.36,Mall Area,2024,5,May,26,6,Sunday,35-44
